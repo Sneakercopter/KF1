@@ -1,0 +1,21 @@
+protocol,answer,typed_by,fields,Dot,GrokBot,Muse,PerplexityComputer,Human,none
+temporal,top class,Dot,2574,2571,1,0,2,0,0
+temporal,with none of these,Dot,2574,2524,1,0,1,0,48
+temporal,top class,GrokBot,1300,0,1300,0,0,0,0
+temporal,with none of these,GrokBot,1300,0,1296,0,0,0,4
+temporal,top class,Muse,1300,0,0,1074,0,226,0
+temporal,with none of these,Muse,1300,0,0,904,0,142,254
+temporal,top class,Perplexity,1027,0,0,6,1021,0,0
+temporal,with none of these,Perplexity,1027,0,0,0,769,0,258
+temporal,top class,Human,10824,0,0,451,6,10367,0
+temporal,with none of these,Human,10824,0,0,331,5,10264,224
+leave-one-session-out,top class,Dot,2691,2688,1,0,2,0,0
+leave-one-session-out,with none of these,Dot,2691,2686,1,0,1,0,3
+leave-one-session-out,top class,GrokBot,1430,0,1430,0,0,0,0
+leave-one-session-out,with none of these,GrokBot,1430,0,1426,0,0,0,4
+leave-one-session-out,top class,Muse,1430,0,0,1294,0,136,0
+leave-one-session-out,with none of these,Muse,1430,0,0,1290,0,85,55
+leave-one-session-out,top class,Perplexity,1157,0,0,0,1157,0,0
+leave-one-session-out,with none of these,Perplexity,1157,0,0,0,1118,0,39
+leave-one-session-out,top class,Human,21893,0,1,2352,7,19533,0
+leave-one-session-out,with none of these,Human,21893,0,0,1980,7,19253,653

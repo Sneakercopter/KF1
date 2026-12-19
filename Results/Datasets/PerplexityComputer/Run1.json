@@ -1,0 +1,2162 @@
+{
+    "fields": {
+      "billing-city": {
+        "summary": {
+          "meanDwellMs": 30.3,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>L": {
+              "count": 2,
+              "meanPressToPressMs": 130,
+              "meanReleaseToPressMs": 79
+            },
+            "L>R": {
+              "count": 2,
+              "meanPressToPressMs": 96,
+              "meanReleaseToPressMs": 76.5
+            },
+            "R>L": {
+              "count": 2,
+              "meanPressToPressMs": 100,
+              "meanReleaseToPressMs": 76
+            }
+          },
+          "meanReleaseToPressMs": 77.2,
+          "meanInterKeyIntervalMs": 108.7
+        },
+        "digraphs": [
+          {
+            "pair": "L>L",
+            "pressToPressMs": 96,
+            "releaseToPressMs": 75
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 97,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 96,
+            "releaseToPressMs": 73
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 95,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 104,
+            "releaseToPressMs": 79
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 164,
+            "releaseToPressMs": 83
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 17070,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 21,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 17166,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 20,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 17263,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 17359,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 19,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 17454,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 17558,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 81,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 17722,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 9.2
+      },
+      "billing-line1": {
+        "summary": {
+          "meanDwellMs": 25.9,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>L": {
+              "count": 5,
+              "meanPressToPressMs": 110.8,
+              "meanReleaseToPressMs": 82.6
+            },
+            "L>R": {
+              "count": 3,
+              "meanPressToPressMs": 101.7,
+              "meanReleaseToPressMs": 76.3
+            },
+            "L>T": {
+              "count": 2,
+              "meanPressToPressMs": 111.5,
+              "meanReleaseToPressMs": 87.5
+            },
+            "R>L": {
+              "count": 3,
+              "meanPressToPressMs": 175,
+              "meanReleaseToPressMs": 149.7
+            },
+            "R>R": {
+              "count": 1,
+              "meanPressToPressMs": 103,
+              "meanReleaseToPressMs": 80
+            },
+            "R>T": {
+              "count": 1,
+              "meanPressToPressMs": 136,
+              "meanReleaseToPressMs": 112
+            },
+            "T>L": {
+              "count": 2,
+              "meanPressToPressMs": 109,
+              "meanReleaseToPressMs": 83.5
+            },
+            "T>R": {
+              "count": 1,
+              "meanPressToPressMs": 121,
+              "meanReleaseToPressMs": 95
+            }
+          },
+          "meanReleaseToPressMs": 95.6,
+          "meanInterKeyIntervalMs": 121.4
+        },
+        "digraphs": [
+          {
+            "pair": "L>L",
+            "pressToPressMs": 107,
+            "releaseToPressMs": 84
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 99,
+            "releaseToPressMs": 75
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 310,
+            "releaseToPressMs": 286
+          },
+          {
+            "pair": "L>T",
+            "pressToPressMs": 121,
+            "releaseToPressMs": 95
+          },
+          {
+            "pair": "T>R",
+            "pressToPressMs": 121,
+            "releaseToPressMs": 95
+          },
+          {
+            "pair": "R>R",
+            "pressToPressMs": 103,
+            "releaseToPressMs": 80
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 110,
+            "releaseToPressMs": 82
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 117,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "L>T",
+            "pressToPressMs": 102,
+            "releaseToPressMs": 80
+          },
+          {
+            "pair": "T>L",
+            "pressToPressMs": 113,
+            "releaseToPressMs": 85
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 101,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 109,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 101,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "R>T",
+            "pressToPressMs": 136,
+            "releaseToPressMs": 112
+          },
+          {
+            "pair": "T>L",
+            "pressToPressMs": 105,
+            "releaseToPressMs": 82
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 105,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 105,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 120,
+            "releaseToPressMs": 93
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 13038,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 13145,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 13244,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 13554,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 13675,
+            "hand": "T",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 13796,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 13899,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 28,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 14009,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 36,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 14126,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 14228,
+            "hand": "T",
+            "kind": "char",
+            "holdMs": 28,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 14341,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 14442,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 31,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 14551,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 14652,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 14788,
+            "hand": "T",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 14893,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 27,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 14998,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 15103,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 27,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 15223,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 27,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 8.24
+      },
+      "billing-line2": {
+        "summary": {
+          "meanDwellMs": 23.4,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>L": {
+              "count": 2,
+              "meanPressToPressMs": 103.5,
+              "meanReleaseToPressMs": 79.5
+            },
+            "L>R": {
+              "count": 4,
+              "meanPressToPressMs": 100,
+              "meanReleaseToPressMs": 77
+            },
+            "L>T": {
+              "count": 1,
+              "meanPressToPressMs": 104,
+              "meanReleaseToPressMs": 80
+            },
+            "R>L": {
+              "count": 3,
+              "meanPressToPressMs": 101.7,
+              "meanReleaseToPressMs": 77
+            },
+            "T>L": {
+              "count": 1,
+              "meanPressToPressMs": 104,
+              "meanReleaseToPressMs": 81
+            }
+          },
+          "meanReleaseToPressMs": 78.1,
+          "meanInterKeyIntervalMs": 101.8
+        },
+        "digraphs": [
+          {
+            "pair": "L>R",
+            "pressToPressMs": 99,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 99,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 109,
+            "releaseToPressMs": 83
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 98,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 103,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 101,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 100,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 105,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "L>T",
+            "pressToPressMs": 104,
+            "releaseToPressMs": 80
+          },
+          {
+            "pair": "T>L",
+            "pressToPressMs": 104,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 98,
+            "releaseToPressMs": 75
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 15597,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 15696,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 15795,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 15904,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 16002,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 16105,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 16206,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 16306,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 29,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 16411,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 16515,
+            "hand": "T",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 16619,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 16717,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 20,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 9.82
+      },
+      "shipping-city": {
+        "summary": {
+          "meanDwellMs": 22.6,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>L": {
+              "count": 2,
+              "meanPressToPressMs": 105.5,
+              "meanReleaseToPressMs": 83.5
+            },
+            "L>R": {
+              "count": 2,
+              "meanPressToPressMs": 106,
+              "meanReleaseToPressMs": 84
+            },
+            "R>L": {
+              "count": 2,
+              "meanPressToPressMs": 100.5,
+              "meanReleaseToPressMs": 76.5
+            }
+          },
+          "meanReleaseToPressMs": 81.3,
+          "meanInterKeyIntervalMs": 104
+        },
+        "digraphs": [
+          {
+            "pair": "L>L",
+            "pressToPressMs": 102,
+            "releaseToPressMs": 82
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 105,
+            "releaseToPressMs": 84
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 98,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 107,
+            "releaseToPressMs": 84
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 103,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 109,
+            "releaseToPressMs": 85
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 10106,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 20,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 10208,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 21,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 10313,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 10411,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 10518,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 10621,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 10730,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 9.62
+      },
+      "billing-region": {
+        "summary": {
+          "meanDwellMs": 22.6,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>L": {
+              "count": 2,
+              "meanPressToPressMs": 98.5,
+              "meanReleaseToPressMs": 76
+            },
+            "L>R": {
+              "count": 2,
+              "meanPressToPressMs": 102,
+              "meanReleaseToPressMs": 77.5
+            },
+            "R>L": {
+              "count": 2,
+              "meanPressToPressMs": 96,
+              "meanReleaseToPressMs": 75
+            }
+          },
+          "meanReleaseToPressMs": 76.2,
+          "meanInterKeyIntervalMs": 98.8
+        },
+        "digraphs": [
+          {
+            "pair": "L>L",
+            "pressToPressMs": 97,
+            "releaseToPressMs": 75
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 105,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 96,
+            "releaseToPressMs": 75
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 100,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 99,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 96,
+            "releaseToPressMs": 75
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 18113,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 18210,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 27,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 18315,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 21,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 18411,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 18511,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 18610,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 21,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 18706,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 10.12
+      },
+      "checkout-email": {
+        "summary": {
+          "meanDwellMs": 28.9,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "?>R": {
+              "count": 2,
+              "meanPressToPressMs": 115.5,
+              "meanReleaseToPressMs": 86.5
+            },
+            "L>?": {
+              "count": 2,
+              "meanPressToPressMs": 110,
+              "meanReleaseToPressMs": 86
+            },
+            "L>L": {
+              "count": 9,
+              "meanPressToPressMs": 113.1,
+              "meanReleaseToPressMs": 84.9
+            },
+            "L>R": {
+              "count": 3,
+              "meanPressToPressMs": 106,
+              "meanReleaseToPressMs": 80.3
+            },
+            "R>L": {
+              "count": 5,
+              "meanPressToPressMs": 115.4,
+              "meanReleaseToPressMs": 80.8
+            },
+            "R>R": {
+              "count": 2,
+              "meanPressToPressMs": 105,
+              "meanReleaseToPressMs": 79.5
+            }
+          },
+          "meanReleaseToPressMs": 83.2,
+          "meanInterKeyIntervalMs": 111.9
+        },
+        "digraphs": [
+          {
+            "pair": "L>L",
+            "pressToPressMs": 109,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 127,
+            "releaseToPressMs": 98
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 109,
+            "releaseToPressMs": 82
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 102,
+            "releaseToPressMs": 80
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 112,
+            "releaseToPressMs": 87
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 112,
+            "releaseToPressMs": 79
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 110,
+            "releaseToPressMs": 79
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 106,
+            "releaseToPressMs": 80
+          },
+          {
+            "pair": "R>R",
+            "pressToPressMs": 107,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 117,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 102,
+            "releaseToPressMs": 79
+          },
+          {
+            "pair": "L>?",
+            "pressToPressMs": 103,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "?>R",
+            "pressToPressMs": 114,
+            "releaseToPressMs": 89
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 108,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 110,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 130,
+            "releaseToPressMs": 105
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 109,
+            "releaseToPressMs": 80
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 110,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "R>R",
+            "pressToPressMs": 103,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 103,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "L>?",
+            "pressToPressMs": 117,
+            "releaseToPressMs": 94
+          },
+          {
+            "pair": "?>R",
+            "pressToPressMs": 117,
+            "releaseToPressMs": 84
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 137,
+            "releaseToPressMs": 78
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 1535,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 28,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 1644,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 29,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 1771,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 27,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 1880,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 1982,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 2094,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 33,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 2206,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 31,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 2316,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 2422,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 2529,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 36,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 2646,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 2748,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 2851,
+            "hand": "?",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 2965,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 27,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 3073,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 29,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 3183,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 3313,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 29,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 3422,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 29,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 3532,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 3635,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 3738,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 3855,
+            "hand": "?",
+            "kind": "char",
+            "holdMs": 33,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 3972,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 59,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 4109,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 33,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 8.94
+      },
+      "shipping-line1": {
+        "summary": {
+          "meanDwellMs": 25.3,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>L": {
+              "count": 5,
+              "meanPressToPressMs": 114.6,
+              "meanReleaseToPressMs": 89.8
+            },
+            "L>R": {
+              "count": 3,
+              "meanPressToPressMs": 103,
+              "meanReleaseToPressMs": 79
+            },
+            "L>T": {
+              "count": 2,
+              "meanPressToPressMs": 107.5,
+              "meanReleaseToPressMs": 78.5
+            },
+            "R>L": {
+              "count": 3,
+              "meanPressToPressMs": 101,
+              "meanReleaseToPressMs": 78
+            },
+            "R>R": {
+              "count": 1,
+              "meanPressToPressMs": 95,
+              "meanReleaseToPressMs": 75
+            },
+            "R>T": {
+              "count": 1,
+              "meanPressToPressMs": 149,
+              "meanReleaseToPressMs": 122
+            },
+            "T>L": {
+              "count": 2,
+              "meanPressToPressMs": 110.5,
+              "meanReleaseToPressMs": 78
+            },
+            "T>R": {
+              "count": 1,
+              "meanPressToPressMs": 96,
+              "meanReleaseToPressMs": 76
+            }
+          },
+          "meanReleaseToPressMs": 83.7,
+          "meanInterKeyIntervalMs": 108.9
+        },
+        "digraphs": [
+          {
+            "pair": "L>L",
+            "pressToPressMs": 102,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 104,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 99,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "L>T",
+            "pressToPressMs": 112,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "T>R",
+            "pressToPressMs": 96,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "R>R",
+            "pressToPressMs": 95,
+            "releaseToPressMs": 75
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 97,
+            "releaseToPressMs": 75
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 97,
+            "releaseToPressMs": 75
+          },
+          {
+            "pair": "L>T",
+            "pressToPressMs": 103,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "T>L",
+            "pressToPressMs": 117,
+            "releaseToPressMs": 80
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 114,
+            "releaseToPressMs": 84
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 102,
+            "releaseToPressMs": 79
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 107,
+            "releaseToPressMs": 84
+          },
+          {
+            "pair": "R>T",
+            "pressToPressMs": 149,
+            "releaseToPressMs": 122
+          },
+          {
+            "pair": "T>L",
+            "pressToPressMs": 104,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 98,
+            "releaseToPressMs": 75
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 107,
+            "releaseToPressMs": 83
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 158,
+            "releaseToPressMs": 130
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 6186,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 21,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 6288,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 6392,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 6491,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 31,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 6603,
+            "hand": "T",
+            "kind": "char",
+            "holdMs": 20,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 6699,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 20,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 6794,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 6891,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 6988,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 27,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 7091,
+            "hand": "T",
+            "kind": "char",
+            "holdMs": 37,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 7208,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 30,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 7322,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 7424,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 7531,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 27,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 7680,
+            "hand": "T",
+            "kind": "char",
+            "holdMs": 28,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 7784,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 7882,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 7989,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 28,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 8147,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 9.18
+      },
+      "shipping-line2": {
+        "summary": {
+          "meanDwellMs": 26.1,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>L": {
+              "count": 2,
+              "meanPressToPressMs": 102.5,
+              "meanReleaseToPressMs": 77.5
+            },
+            "L>R": {
+              "count": 4,
+              "meanPressToPressMs": 111.8,
+              "meanReleaseToPressMs": 82.8
+            },
+            "L>T": {
+              "count": 1,
+              "meanPressToPressMs": 103,
+              "meanReleaseToPressMs": 76
+            },
+            "R>L": {
+              "count": 3,
+              "meanPressToPressMs": 107.7,
+              "meanReleaseToPressMs": 83.7
+            },
+            "T>L": {
+              "count": 1,
+              "meanPressToPressMs": 102,
+              "meanReleaseToPressMs": 77
+            }
+          },
+          "meanReleaseToPressMs": 80.9,
+          "meanInterKeyIntervalMs": 107.3
+        },
+        "digraphs": [
+          {
+            "pair": "L>R",
+            "pressToPressMs": 112,
+            "releaseToPressMs": 75
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 97,
+            "releaseToPressMs": 75
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 104,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 101,
+            "releaseToPressMs": 79
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 112,
+            "releaseToPressMs": 89
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 122,
+            "releaseToPressMs": 100
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 121,
+            "releaseToPressMs": 93
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 104,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "L>T",
+            "pressToPressMs": 103,
+            "releaseToPressMs": 76
+          },
+          {
+            "pair": "T>L",
+            "pressToPressMs": 102,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 102,
+            "releaseToPressMs": 74
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 8550,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 37,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 8662,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 8759,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 28,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 8863,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 8964,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 9076,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 9198,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 28,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 9319,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 28,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 9423,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 27,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 9526,
+            "hand": "T",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 9628,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 28,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 9730,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 9.32
+      },
+      "shipping-region": {
+        "summary": {
+          "meanDwellMs": 24.4,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>L": {
+              "count": 2,
+              "meanPressToPressMs": 101.5,
+              "meanReleaseToPressMs": 79
+            },
+            "L>R": {
+              "count": 2,
+              "meanPressToPressMs": 107,
+              "meanReleaseToPressMs": 79.5
+            },
+            "R>L": {
+              "count": 2,
+              "meanPressToPressMs": 102,
+              "meanReleaseToPressMs": 79
+            }
+          },
+          "meanReleaseToPressMs": 79.2,
+          "meanInterKeyIntervalMs": 103.5
+        },
+        "digraphs": [
+          {
+            "pair": "L>L",
+            "pressToPressMs": 99,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 109,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 104,
+            "releaseToPressMs": 80
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 104,
+            "releaseToPressMs": 80
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 105,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 100,
+            "releaseToPressMs": 78
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 11120,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 21,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 11219,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 28,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 11328,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 11432,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 11536,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 27,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 11641,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 11741,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 9.66
+      },
+      "checkout-last-name": {
+        "summary": {
+          "meanDwellMs": 32.2,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>R": {
+              "count": 1,
+              "meanPressToPressMs": 100,
+              "meanReleaseToPressMs": 77
+            },
+            "R>L": {
+              "count": 1,
+              "meanPressToPressMs": 103,
+              "meanReleaseToPressMs": 77
+            },
+            "R>R": {
+              "count": 2,
+              "meanPressToPressMs": 116,
+              "meanReleaseToPressMs": 81
+            }
+          },
+          "meanReleaseToPressMs": 79,
+          "meanInterKeyIntervalMs": 108.8
+        },
+        "digraphs": [
+          {
+            "pair": "R>R",
+            "pressToPressMs": 127,
+            "releaseToPressMs": 79
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 103,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 100,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "R>R",
+            "pressToPressMs": 105,
+            "releaseToPressMs": 83
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 5330,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 48,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 5457,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 5560,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 5660,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 5765,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 42,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 9.2
+      },
+      "billing-postal-code": {
+        "summary": {
+          "meanDwellMs": 28.6,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>R": {
+              "count": 2,
+              "meanPressToPressMs": 100.5,
+              "meanReleaseToPressMs": 78
+            },
+            "R>L": {
+              "count": 1,
+              "meanPressToPressMs": 137,
+              "meanReleaseToPressMs": 81
+            },
+            "same": {
+              "count": 1,
+              "meanPressToPressMs": 100,
+              "meanReleaseToPressMs": 78
+            }
+          },
+          "meanReleaseToPressMs": 78.8,
+          "meanInterKeyIntervalMs": 109.5
+        },
+        "digraphs": [
+          {
+            "pair": "L>R",
+            "pressToPressMs": 100,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 137,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "same",
+            "pressToPressMs": 100,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 101,
+            "releaseToPressMs": 79
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 19108,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 23,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 19208,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 56,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 19345,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 19445,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 19546,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 20,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 9.13
+      },
+      "checkout-first-name": {
+        "summary": {
+          "meanDwellMs": 24,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>L": {
+              "count": 1,
+              "meanPressToPressMs": 105,
+              "meanReleaseToPressMs": 81
+            },
+            "L>R": {
+              "count": 1,
+              "meanPressToPressMs": 99,
+              "meanReleaseToPressMs": 74
+            },
+            "R>L": {
+              "count": 1,
+              "meanPressToPressMs": 105,
+              "meanReleaseToPressMs": 84
+            },
+            "R>R": {
+              "count": 1,
+              "meanPressToPressMs": 99,
+              "meanReleaseToPressMs": 74
+            }
+          },
+          "meanReleaseToPressMs": 78.3,
+          "meanInterKeyIntervalMs": 102
+        },
+        "digraphs": [
+          {
+            "pair": "R>R",
+            "pressToPressMs": 99,
+            "releaseToPressMs": 74
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 105,
+            "releaseToPressMs": 84
+          },
+          {
+            "pair": "L>L",
+            "pressToPressMs": 105,
+            "releaseToPressMs": 81
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 99,
+            "releaseToPressMs": 74
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 4502,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 4601,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 21,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 4706,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 24,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 4811,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 4910,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 9.8
+      },
+      "shipping-postal-code": {
+        "summary": {
+          "meanDwellMs": 30.8,
+          "rolloverRatio": 0,
+          "digraphLatencyMs": {
+            "L>R": {
+              "count": 2,
+              "meanPressToPressMs": 115.5,
+              "meanReleaseToPressMs": 90.5
+            },
+            "R>L": {
+              "count": 1,
+              "meanPressToPressMs": 99,
+              "meanReleaseToPressMs": 77
+            },
+            "same": {
+              "count": 1,
+              "meanPressToPressMs": 104,
+              "meanReleaseToPressMs": 78
+            }
+          },
+          "meanReleaseToPressMs": 84,
+          "meanInterKeyIntervalMs": 108.5
+        },
+        "digraphs": [
+          {
+            "pair": "L>R",
+            "pressToPressMs": 131,
+            "releaseToPressMs": 106
+          },
+          {
+            "pair": "R>L",
+            "pressToPressMs": 99,
+            "releaseToPressMs": 77
+          },
+          {
+            "pair": "same",
+            "pressToPressMs": 104,
+            "releaseToPressMs": 78
+          },
+          {
+            "pair": "L>R",
+            "pressToPressMs": 100,
+            "releaseToPressMs": 75
+          }
+        ],
+        "keystrokes": [
+          {
+            "t": 12110,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 12241,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 22,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 12340,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 26,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 12444,
+            "hand": "L",
+            "kind": "char",
+            "holdMs": 25,
+            "repeat": false,
+            "trusted": true
+          },
+          {
+            "t": 12544,
+            "hand": "R",
+            "kind": "char",
+            "holdMs": 56,
+            "repeat": false,
+            "trusted": true
+          }
+        ],
+        "keystrokesPerSecond": 9.22
+      }
+    },
+    "version": 2
+  }

@@ -1,0 +1,11 @@
+{
+  "name": "kf1-lib",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KF1 keystroke fingerprint encoder",
+  "main": "KF1-Collector.js",
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "simple-statistics": "^7.8.3"
+  }
+}

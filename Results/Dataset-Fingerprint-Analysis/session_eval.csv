@@ -1,0 +1,673 @@
+protocol,variant,class,group,fields,top_right_1_key,top_right_2_keys,top_right_3_keys,top_right_5_keys,top_right_all_keys,open_right,open_none,open_wrong,wrong_labels
+temporal,five-way,Dot,S1,130,124,125,128,128,129,107,22,1,PerplexityComputer:1
+temporal,five-way,Dot,S2,260,249,260,260,260,260,260,0,0,
+temporal,five-way,Dot,S3,130,117,129,129,130,130,130,0,0,
+temporal,five-way,Dot,S4,208,204,208,208,208,207,207,0,1,GrokBot:1
+temporal,five-way,Dot,S5,130,123,130,129,130,130,130,0,0,
+temporal,five-way,Dot,S6,130,118,130,130,130,130,130,0,0,
+temporal,five-way,Dot,S7,130,130,130,130,130,130,129,1,0,
+temporal,five-way,Dot,S8,130,125,130,130,130,130,125,5,0,
+temporal,five-way,Dot,S9,130,129,130,130,130,130,130,0,0,
+temporal,five-way,Dot,S10,130,110,129,129,130,130,129,1,0,
+temporal,five-way,Dot,S11,130,125,130,130,130,130,129,1,0,
+temporal,five-way,Dot,S12,130,130,130,130,130,130,130,0,0,
+temporal,five-way,Dot,S13,130,121,130,130,130,130,130,0,0,
+temporal,five-way,Dot,S14,130,124,130,130,130,130,125,5,0,
+temporal,five-way,Dot,S15,156,156,156,156,156,156,155,1,0,
+temporal,five-way,Dot,S16,130,127,129,129,129,129,121,9,0,
+temporal,five-way,Dot,S17,130,128,130,130,130,130,129,1,0,
+temporal,five-way,Dot,S18,130,119,129,130,130,130,128,2,0,
+temporal,five-way,GrokBot,S1,130,92,124,125,125,130,129,1,0,
+temporal,five-way,GrokBot,S2,130,94,125,127,127,130,129,1,0,
+temporal,five-way,GrokBot,S3,130,104,127,127,127,130,130,0,0,
+temporal,five-way,GrokBot,S4,130,105,126,127,127,130,130,0,0,
+temporal,five-way,GrokBot,S5,130,102,127,127,127,130,130,0,0,
+temporal,five-way,GrokBot,S6,130,95,126,127,127,130,130,0,0,
+temporal,five-way,GrokBot,S7,130,97,126,127,127,130,129,1,0,
+temporal,five-way,GrokBot,S8,130,104,126,127,127,130,130,0,0,
+temporal,five-way,GrokBot,S9,130,99,127,127,127,130,130,0,0,
+temporal,five-way,GrokBot,S10,130,96,124,127,127,130,129,1,0,
+temporal,five-way,Muse,S1,130,1,0,0,0,0,0,51,79,Human:79
+temporal,five-way,Muse,S2,130,87,109,106,111,117,99,23,8,Human:8
+temporal,five-way,Muse,S3,130,84,109,111,115,121,100,25,5,Human:5
+temporal,five-way,Muse,S4,130,95,114,112,112,122,106,19,5,Human:5
+temporal,five-way,Muse,S5,130,90,113,105,108,116,100,21,9,Human:9
+temporal,five-way,Muse,S6,130,86,107,105,108,120,96,27,7,Human:7
+temporal,five-way,Muse,S7,130,91,112,110,113,121,99,23,8,Human:8
+temporal,five-way,Muse,S8,130,86,106,103,109,121,106,19,5,Human:5
+temporal,five-way,Muse,S9,130,88,110,109,109,117,94,29,7,Human:7
+temporal,five-way,Muse,S10,130,90,107,107,110,119,104,17,9,Human:9
+temporal,five-way,PerplexityComputer,S1,130,124,129,130,130,130,128,2,0,
+temporal,five-way,PerplexityComputer,S2,130,129,129,130,130,130,128,2,0,
+temporal,five-way,PerplexityComputer,S3,130,127,130,130,130,130,129,1,0,
+temporal,five-way,PerplexityComputer,S5,130,130,125,125,126,126,0,130,0,
+temporal,five-way,PerplexityComputer,S6,117,112,106,115,115,115,0,117,0,
+temporal,five-way,PerplexityComputer,S7,130,129,130,130,130,130,128,2,0,
+temporal,five-way,PerplexityComputer,S8,130,127,130,130,130,130,130,0,0,
+temporal,five-way,PerplexityComputer,S10,130,127,130,130,130,130,126,4,0,
+temporal,five-way,Human,CF6,2188,2118,2044,2092,2115,2119,2098,39,51,Muse:51
+temporal,five-way,Human,CF7,2237,2132,2056,2116,2131,2136,2114,40,83,Muse:82 PerplexityComputer:1
+temporal,five-way,Human,CF8,2229,2116,2074,2132,2150,2152,2141,36,52,Muse:49 PerplexityComputer:3
+temporal,five-way,Human,CF9,2119,2061,1944,2001,2026,2031,2005,44,70,Muse:70
+temporal,five-way,Human,CF10,2051,1946,1896,1924,1930,1929,1906,65,80,Muse:79 PerplexityComputer:1
+temporal,no Shift table,Dot,S1,130,124,125,128,128,129,107,22,1,PerplexityComputer:1
+temporal,no Shift table,Dot,S2,260,249,257,260,260,260,260,0,0,
+temporal,no Shift table,Dot,S3,130,117,123,129,130,130,130,0,0,
+temporal,no Shift table,Dot,S4,208,204,203,208,208,207,207,0,1,GrokBot:1
+temporal,no Shift table,Dot,S5,130,123,125,129,130,130,130,0,0,
+temporal,no Shift table,Dot,S6,130,118,123,130,130,130,130,0,0,
+temporal,no Shift table,Dot,S7,130,130,130,130,130,130,129,1,0,
+temporal,no Shift table,Dot,S8,130,125,130,130,130,130,125,5,0,
+temporal,no Shift table,Dot,S9,130,129,130,130,130,130,130,0,0,
+temporal,no Shift table,Dot,S10,130,110,117,129,130,130,129,1,0,
+temporal,no Shift table,Dot,S11,130,125,127,130,130,130,129,1,0,
+temporal,no Shift table,Dot,S12,130,130,130,130,130,130,130,0,0,
+temporal,no Shift table,Dot,S13,130,121,120,130,130,130,130,0,0,
+temporal,no Shift table,Dot,S14,130,124,123,130,130,130,125,5,0,
+temporal,no Shift table,Dot,S15,156,156,156,156,156,156,155,1,0,
+temporal,no Shift table,Dot,S16,130,127,127,129,129,129,121,9,0,
+temporal,no Shift table,Dot,S17,130,128,126,130,130,130,129,1,0,
+temporal,no Shift table,Dot,S18,130,119,121,130,130,130,128,2,0,
+temporal,no Shift table,GrokBot,S1,130,92,124,125,125,130,129,1,0,
+temporal,no Shift table,GrokBot,S2,130,94,125,127,127,130,129,1,0,
+temporal,no Shift table,GrokBot,S3,130,104,127,127,127,130,130,0,0,
+temporal,no Shift table,GrokBot,S4,130,105,126,127,127,130,130,0,0,
+temporal,no Shift table,GrokBot,S5,130,102,127,127,127,130,130,0,0,
+temporal,no Shift table,GrokBot,S6,130,95,126,127,127,130,130,0,0,
+temporal,no Shift table,GrokBot,S7,130,97,126,127,127,130,129,1,0,
+temporal,no Shift table,GrokBot,S8,130,104,126,127,127,130,130,0,0,
+temporal,no Shift table,GrokBot,S9,130,99,127,127,127,130,130,0,0,
+temporal,no Shift table,GrokBot,S10,130,96,124,127,127,130,129,1,0,
+temporal,no Shift table,Muse,S1,130,23,0,0,0,0,0,51,79,Human:79
+temporal,no Shift table,Muse,S2,130,105,87,84,100,103,91,26,13,Human:13
+temporal,no Shift table,Muse,S3,130,111,86,94,103,110,94,29,7,Human:7
+temporal,no Shift table,Muse,S4,130,113,87,86,105,115,102,20,8,Human:8
+temporal,no Shift table,Muse,S5,130,109,87,84,103,114,98,24,8,Human:8
+temporal,no Shift table,Muse,S6,130,102,83,84,96,109,92,26,12,Human:12
+temporal,no Shift table,Muse,S7,130,118,93,90,104,115,95,26,9,Human:9
+temporal,no Shift table,Muse,S8,130,111,82,84,99,111,98,22,10,Human:10
+temporal,no Shift table,Muse,S9,130,115,95,98,102,105,85,35,10,Human:10
+temporal,no Shift table,Muse,S10,130,112,86,89,100,113,102,17,11,Human:11
+temporal,no Shift table,PerplexityComputer,S1,130,124,129,130,130,130,128,2,0,
+temporal,no Shift table,PerplexityComputer,S2,130,129,129,130,130,130,128,2,0,
+temporal,no Shift table,PerplexityComputer,S3,130,127,129,130,130,130,129,1,0,
+temporal,no Shift table,PerplexityComputer,S5,130,130,125,125,125,126,0,130,0,
+temporal,no Shift table,PerplexityComputer,S6,117,112,106,115,115,115,0,117,0,
+temporal,no Shift table,PerplexityComputer,S7,130,129,130,130,130,130,128,2,0,
+temporal,no Shift table,PerplexityComputer,S8,130,127,129,130,130,130,130,0,0,
+temporal,no Shift table,PerplexityComputer,S10,130,127,130,130,130,130,126,4,0,
+temporal,no Shift table,Human,CF6,2188,1365,1972,2049,2073,2077,2057,64,67,Muse:67
+temporal,no Shift table,Human,CF7,2237,1414,1993,2075,2093,2098,2076,65,96,Muse:95 PerplexityComputer:1
+temporal,no Shift table,Human,CF8,2229,1504,2005,2080,2102,2104,2092,65,72,Muse:69 PerplexityComputer:3
+temporal,no Shift table,Human,CF9,2119,1355,1881,1957,1983,1991,1965,68,86,Muse:86
+temporal,no Shift table,Human,CF10,2051,1408,1810,1862,1874,1876,1854,97,100,Muse:99 PerplexityComputer:1
+temporal,no profile check,Dot,S1,130,124,125,128,128,129,129,0,1,PerplexityComputer:1
+temporal,no profile check,Dot,S2,260,249,260,260,260,260,260,0,0,
+temporal,no profile check,Dot,S3,130,117,129,129,130,130,130,0,0,
+temporal,no profile check,Dot,S4,208,204,208,208,208,207,207,0,1,GrokBot:1
+temporal,no profile check,Dot,S5,130,123,130,129,130,130,130,0,0,
+temporal,no profile check,Dot,S6,130,118,130,130,130,130,130,0,0,
+temporal,no profile check,Dot,S7,130,130,130,130,130,130,130,0,0,
+temporal,no profile check,Dot,S8,130,125,130,130,130,130,130,0,0,
+temporal,no profile check,Dot,S9,130,129,130,130,130,130,130,0,0,
+temporal,no profile check,Dot,S10,130,110,129,129,130,130,130,0,0,
+temporal,no profile check,Dot,S11,130,125,130,130,130,130,130,0,0,
+temporal,no profile check,Dot,S12,130,130,130,130,130,130,130,0,0,
+temporal,no profile check,Dot,S13,130,121,130,130,130,130,130,0,0,
+temporal,no profile check,Dot,S14,130,124,130,130,130,130,130,0,0,
+temporal,no profile check,Dot,S15,156,156,156,156,156,156,156,0,0,
+temporal,no profile check,Dot,S16,130,127,129,129,129,129,129,0,1,PerplexityComputer:1
+temporal,no profile check,Dot,S17,130,128,130,130,130,130,130,0,0,
+temporal,no profile check,Dot,S18,130,119,129,130,130,130,130,0,0,
+temporal,no profile check,GrokBot,S1,130,92,124,125,125,130,130,0,0,
+temporal,no profile check,GrokBot,S2,130,94,125,127,127,130,130,0,0,
+temporal,no profile check,GrokBot,S3,130,104,127,127,127,130,130,0,0,
+temporal,no profile check,GrokBot,S4,130,105,126,127,127,130,130,0,0,
+temporal,no profile check,GrokBot,S5,130,102,127,127,127,130,130,0,0,
+temporal,no profile check,GrokBot,S6,130,95,126,127,127,130,130,0,0,
+temporal,no profile check,GrokBot,S7,130,97,126,127,127,130,130,0,0,
+temporal,no profile check,GrokBot,S8,130,104,126,127,127,130,130,0,0,
+temporal,no profile check,GrokBot,S9,130,99,127,127,127,130,130,0,0,
+temporal,no profile check,GrokBot,S10,130,96,124,127,127,130,130,0,0,
+temporal,no profile check,Muse,S1,130,1,0,0,0,0,0,0,130,Human:130
+temporal,no profile check,Muse,S2,130,87,109,106,111,117,117,0,13,Human:13
+temporal,no profile check,Muse,S3,130,84,109,111,115,121,121,0,9,Human:9
+temporal,no profile check,Muse,S4,130,95,114,112,112,122,122,0,8,Human:8
+temporal,no profile check,Muse,S5,130,90,113,105,108,116,116,0,14,Human:14
+temporal,no profile check,Muse,S6,130,86,107,105,108,120,120,0,10,Human:10
+temporal,no profile check,Muse,S7,130,91,112,110,113,121,121,0,9,Human:9
+temporal,no profile check,Muse,S8,130,86,106,103,109,121,121,0,9,Human:9
+temporal,no profile check,Muse,S9,130,88,110,109,109,117,117,0,13,Human:13
+temporal,no profile check,Muse,S10,130,90,107,107,110,119,119,0,11,Human:11
+temporal,no profile check,PerplexityComputer,S1,130,124,129,130,130,130,130,0,0,
+temporal,no profile check,PerplexityComputer,S2,130,129,129,130,130,130,130,0,0,
+temporal,no profile check,PerplexityComputer,S3,130,127,130,130,130,130,130,0,0,
+temporal,no profile check,PerplexityComputer,S5,130,130,125,125,126,126,126,0,4,Muse:4
+temporal,no profile check,PerplexityComputer,S6,117,112,106,115,115,115,115,0,2,Muse:2
+temporal,no profile check,PerplexityComputer,S7,130,129,130,130,130,130,130,0,0,
+temporal,no profile check,PerplexityComputer,S8,130,127,130,130,130,130,130,0,0,
+temporal,no profile check,PerplexityComputer,S10,130,127,130,130,130,130,130,0,0,
+temporal,no profile check,Human,CF6,2188,2118,2044,2092,2115,2119,2119,0,69,Muse:69
+temporal,no profile check,Human,CF7,2237,2132,2056,2116,2131,2136,2136,0,101,Muse:99 PerplexityComputer:2
+temporal,no profile check,Human,CF8,2229,2116,2074,2132,2150,2152,2152,0,77,Muse:74 PerplexityComputer:3
+temporal,no profile check,Human,CF9,2119,2061,1944,2001,2026,2031,2031,0,88,Muse:88
+temporal,no profile check,Human,CF10,2051,1946,1896,1924,1930,1929,1929,0,122,Muse:121 PerplexityComputer:1
+temporal,site prior 99% human,Dot,S1,130,67,113,120,126,119,101,29,0,
+temporal,site prior 99% human,Dot,S2,260,123,260,260,260,260,260,0,0,
+temporal,site prior 99% human,Dot,S3,130,40,129,129,130,130,130,0,0,
+temporal,site prior 99% human,Dot,S4,208,115,207,208,208,206,206,1,1,GrokBot:1
+temporal,site prior 99% human,Dot,S5,130,51,130,129,130,130,130,0,0,
+temporal,site prior 99% human,Dot,S6,130,42,130,130,130,130,130,0,0,
+temporal,site prior 99% human,Dot,S7,130,106,130,130,130,130,129,1,0,
+temporal,site prior 99% human,Dot,S8,130,62,129,130,130,130,125,5,0,
+temporal,site prior 99% human,Dot,S9,130,95,129,130,130,130,130,0,0,
+temporal,site prior 99% human,Dot,S10,130,19,128,128,130,130,129,1,0,
+temporal,site prior 99% human,Dot,S11,130,73,130,130,130,130,129,1,0,
+temporal,site prior 99% human,Dot,S12,130,95,130,130,130,130,130,0,0,
+temporal,site prior 99% human,Dot,S13,130,35,130,130,130,130,130,0,0,
+temporal,site prior 99% human,Dot,S14,130,60,128,130,130,130,125,5,0,
+temporal,site prior 99% human,Dot,S15,156,116,155,156,156,156,155,1,0,
+temporal,site prior 99% human,Dot,S16,130,75,123,126,127,126,121,9,0,
+temporal,site prior 99% human,Dot,S17,130,79,128,130,130,130,129,1,0,
+temporal,site prior 99% human,Dot,S18,130,51,129,129,130,130,128,2,0,
+temporal,site prior 99% human,GrokBot,S1,130,92,124,125,125,130,129,1,0,
+temporal,site prior 99% human,GrokBot,S2,130,94,125,127,127,130,129,1,0,
+temporal,site prior 99% human,GrokBot,S3,130,104,127,127,127,130,130,0,0,
+temporal,site prior 99% human,GrokBot,S4,130,105,126,127,127,130,130,0,0,
+temporal,site prior 99% human,GrokBot,S5,130,102,127,127,127,130,130,0,0,
+temporal,site prior 99% human,GrokBot,S6,130,95,126,127,127,130,130,0,0,
+temporal,site prior 99% human,GrokBot,S7,130,97,125,127,127,130,129,1,0,
+temporal,site prior 99% human,GrokBot,S8,130,104,126,127,127,130,130,0,0,
+temporal,site prior 99% human,GrokBot,S9,130,99,127,127,127,130,130,0,0,
+temporal,site prior 99% human,GrokBot,S10,130,96,124,127,127,130,129,1,0,
+temporal,site prior 99% human,Muse,S1,130,0,0,0,0,0,0,51,79,Human:79
+temporal,site prior 99% human,Muse,S2,130,15,6,12,14,3,2,87,41,Human:41
+temporal,site prior 99% human,Muse,S3,130,21,5,10,10,10,9,75,46,Human:46
+temporal,site prior 99% human,Muse,S4,130,13,5,9,13,8,7,80,43,Human:43
+temporal,site prior 99% human,Muse,S5,130,10,4,11,13,7,6,75,49,Human:49
+temporal,site prior 99% human,Muse,S6,130,18,8,12,13,8,8,75,47,Human:47
+temporal,site prior 99% human,Muse,S7,130,17,4,9,17,7,4,76,50,Human:50
+temporal,site prior 99% human,Muse,S8,130,18,1,10,11,6,6,75,49,Human:49
+temporal,site prior 99% human,Muse,S9,130,15,2,10,12,5,4,80,46,Human:46
+temporal,site prior 99% human,Muse,S10,130,20,5,6,10,3,3,86,41,Human:41
+temporal,site prior 99% human,PerplexityComputer,S1,130,0,117,128,130,127,125,5,0,
+temporal,site prior 99% human,PerplexityComputer,S2,130,0,121,128,130,130,128,2,0,
+temporal,site prior 99% human,PerplexityComputer,S3,130,0,124,128,130,129,128,2,0,
+temporal,site prior 99% human,PerplexityComputer,S5,130,0,101,87,88,28,0,130,0,
+temporal,site prior 99% human,PerplexityComputer,S6,117,0,95,86,85,30,0,117,0,
+temporal,site prior 99% human,PerplexityComputer,S7,130,0,126,130,129,128,127,3,0,
+temporal,site prior 99% human,PerplexityComputer,S8,130,0,124,130,130,130,130,0,0,
+temporal,site prior 99% human,PerplexityComputer,S10,130,0,118,128,130,129,126,4,0,
+temporal,site prior 99% human,Human,CF6,2188,2188,2188,2188,2188,2188,2167,21,0,
+temporal,site prior 99% human,Human,CF7,2237,2237,2236,2237,2237,2237,2214,23,0,
+temporal,site prior 99% human,Human,CF8,2229,2229,2228,2228,2229,2229,2214,15,0,
+temporal,site prior 99% human,Human,CF9,2119,2119,2118,2119,2119,2119,2091,28,0,
+temporal,site prior 99% human,Human,CF10,2051,2050,2050,2050,2050,2050,2025,25,1,Muse:1
+temporal,hybrid,Dot,S1,130,125,125,125,130,130,107,23,0,
+temporal,hybrid,Dot,S2,260,249,260,260,260,260,260,0,0,
+temporal,hybrid,Dot,S3,130,117,130,130,130,130,130,0,0,
+temporal,hybrid,Dot,S4,208,204,207,207,208,207,207,0,1,GrokBot:1
+temporal,hybrid,Dot,S5,130,123,130,130,130,130,130,0,0,
+temporal,hybrid,Dot,S6,130,118,130,130,130,130,130,0,0,
+temporal,hybrid,Dot,S7,130,130,130,130,130,130,129,1,0,
+temporal,hybrid,Dot,S8,130,125,128,128,129,129,125,5,0,
+temporal,hybrid,Dot,S9,130,129,129,129,130,130,130,0,0,
+temporal,hybrid,Dot,S10,130,110,130,130,130,130,129,1,0,
+temporal,hybrid,Dot,S11,130,125,130,130,130,130,129,1,0,
+temporal,hybrid,Dot,S12,130,130,130,130,130,130,130,0,0,
+temporal,hybrid,Dot,S13,130,121,130,130,130,130,130,0,0,
+temporal,hybrid,Dot,S14,130,124,130,130,130,130,125,5,0,
+temporal,hybrid,Dot,S15,156,156,156,156,156,156,155,1,0,
+temporal,hybrid,Dot,S16,130,127,127,127,130,130,121,9,0,
+temporal,hybrid,Dot,S17,130,128,130,130,130,130,129,1,0,
+temporal,hybrid,Dot,S18,130,119,130,130,130,130,128,2,0,
+temporal,hybrid,GrokBot,S1,130,92,125,125,125,130,129,1,0,
+temporal,hybrid,GrokBot,S2,130,94,127,127,127,130,129,1,0,
+temporal,hybrid,GrokBot,S3,130,104,127,127,127,130,130,0,0,
+temporal,hybrid,GrokBot,S4,130,105,127,127,127,130,130,0,0,
+temporal,hybrid,GrokBot,S5,130,102,127,127,127,130,130,0,0,
+temporal,hybrid,GrokBot,S6,130,95,127,127,127,130,130,0,0,
+temporal,hybrid,GrokBot,S7,130,97,127,127,127,130,129,1,0,
+temporal,hybrid,GrokBot,S8,130,104,127,127,127,130,130,0,0,
+temporal,hybrid,GrokBot,S9,130,99,127,127,127,130,130,0,0,
+temporal,hybrid,GrokBot,S10,130,96,127,127,127,130,129,1,0,
+temporal,hybrid,Muse,S1,130,1,0,0,0,0,0,51,79,Human:79
+temporal,hybrid,Muse,S2,130,88,109,106,111,117,99,23,8,Human:8
+temporal,hybrid,Muse,S3,130,84,109,111,115,121,100,25,5,Human:5
+temporal,hybrid,Muse,S4,130,95,114,112,112,122,106,19,5,Human:5
+temporal,hybrid,Muse,S5,130,90,113,105,108,116,100,21,9,Human:9
+temporal,hybrid,Muse,S6,130,86,107,105,108,120,96,27,7,Human:7
+temporal,hybrid,Muse,S7,130,91,112,110,113,121,99,23,8,Human:8
+temporal,hybrid,Muse,S8,130,86,106,103,109,121,106,19,5,Human:5
+temporal,hybrid,Muse,S9,130,90,110,109,109,117,94,29,7,Human:7
+temporal,hybrid,Muse,S10,130,90,107,107,110,119,104,17,9,Human:9
+temporal,hybrid,PerplexityComputer,S1,130,123,123,123,129,129,127,3,0,
+temporal,hybrid,PerplexityComputer,S2,130,126,126,126,129,130,128,2,0,
+temporal,hybrid,PerplexityComputer,S3,130,124,124,124,129,130,129,1,0,
+temporal,hybrid,PerplexityComputer,S5,130,123,123,123,129,130,0,130,0,
+temporal,hybrid,PerplexityComputer,S6,117,112,112,112,116,116,0,117,0,
+temporal,hybrid,PerplexityComputer,S7,130,123,123,123,129,130,128,2,0,
+temporal,hybrid,PerplexityComputer,S8,130,127,127,127,130,130,130,0,0,
+temporal,hybrid,PerplexityComputer,S10,130,127,127,127,130,130,126,4,0,
+temporal,hybrid,Human,CF6,2188,2115,2038,2085,2113,2117,2096,41,51,Muse:51
+temporal,hybrid,Human,CF7,2237,2132,2051,2111,2130,2135,2113,41,83,Muse:82 PerplexityComputer:1
+temporal,hybrid,Human,CF8,2229,2115,2063,2120,2150,2152,2141,38,50,Muse:49 PerplexityComputer:1
+temporal,hybrid,Human,CF9,2119,2061,1943,2000,2026,2031,2005,44,70,Muse:70
+temporal,hybrid,Human,CF10,2051,1946,1891,1917,1925,1925,1903,68,80,Muse:79 PerplexityComputer:1
+temporal,card v1,Dot,S1,130,125,125,125,130,130,107,23,0,
+temporal,card v1,Dot,S2,260,249,260,260,260,260,260,0,0,
+temporal,card v1,Dot,S3,130,117,130,130,130,130,130,0,0,
+temporal,card v1,Dot,S4,208,204,207,207,208,207,207,0,1,GrokBot:1
+temporal,card v1,Dot,S5,130,123,130,130,130,130,130,0,0,
+temporal,card v1,Dot,S6,130,118,130,130,130,130,130,0,0,
+temporal,card v1,Dot,S7,130,130,130,130,130,130,129,1,0,
+temporal,card v1,Dot,S8,130,125,128,128,129,129,125,5,0,
+temporal,card v1,Dot,S9,130,129,129,129,130,130,130,0,0,
+temporal,card v1,Dot,S10,130,110,130,130,130,130,129,1,0,
+temporal,card v1,Dot,S11,130,125,130,130,130,130,129,1,0,
+temporal,card v1,Dot,S12,130,130,130,130,130,130,130,0,0,
+temporal,card v1,Dot,S13,130,121,130,130,130,130,130,0,0,
+temporal,card v1,Dot,S14,130,124,130,130,130,130,125,5,0,
+temporal,card v1,Dot,S15,156,156,156,156,156,156,155,1,0,
+temporal,card v1,Dot,S16,130,127,127,127,130,130,121,9,0,
+temporal,card v1,Dot,S17,130,128,130,130,130,130,129,1,0,
+temporal,card v1,Dot,S18,130,119,130,130,130,130,128,2,0,
+temporal,card v1,GrokBot,S1,130,92,125,125,125,130,129,1,0,
+temporal,card v1,GrokBot,S2,130,94,127,127,127,130,129,1,0,
+temporal,card v1,GrokBot,S3,130,104,127,127,127,130,130,0,0,
+temporal,card v1,GrokBot,S4,130,105,127,127,127,130,130,0,0,
+temporal,card v1,GrokBot,S5,130,102,127,127,127,130,130,0,0,
+temporal,card v1,GrokBot,S6,130,95,127,127,127,130,130,0,0,
+temporal,card v1,GrokBot,S7,130,97,127,127,127,130,129,1,0,
+temporal,card v1,GrokBot,S8,130,104,127,127,127,130,130,0,0,
+temporal,card v1,GrokBot,S9,130,99,127,127,127,130,130,0,0,
+temporal,card v1,GrokBot,S10,130,96,127,127,127,130,129,1,0,
+temporal,card v1,Muse,S1,130,130,130,130,130,130,0,130,0,
+temporal,card v1,Muse,S2,130,130,130,130,130,130,111,19,0,
+temporal,card v1,Muse,S3,130,130,130,130,130,130,108,22,0,
+temporal,card v1,Muse,S4,130,130,130,130,130,130,114,16,0,
+temporal,card v1,Muse,S5,130,130,130,130,130,130,112,18,0,
+temporal,card v1,Muse,S6,130,130,130,130,130,130,105,25,0,
+temporal,card v1,Muse,S7,130,130,130,130,130,130,106,24,0,
+temporal,card v1,Muse,S8,130,130,130,130,130,130,111,19,0,
+temporal,card v1,Muse,S9,130,130,130,130,130,130,106,24,0,
+temporal,card v1,Muse,S10,130,130,130,130,130,130,113,17,0,
+temporal,card v1,PerplexityComputer,S1,130,123,123,123,129,129,127,3,0,
+temporal,card v1,PerplexityComputer,S2,130,126,126,126,129,130,128,2,0,
+temporal,card v1,PerplexityComputer,S3,130,124,124,124,129,130,129,1,0,
+temporal,card v1,PerplexityComputer,S5,130,123,123,123,129,130,0,130,0,
+temporal,card v1,PerplexityComputer,S6,117,112,112,112,116,116,0,117,0,
+temporal,card v1,PerplexityComputer,S7,130,123,123,123,129,130,128,2,0,
+temporal,card v1,PerplexityComputer,S8,130,127,127,127,130,130,130,0,0,
+temporal,card v1,PerplexityComputer,S10,130,127,127,127,130,130,126,4,0,
+temporal,card v1,Human,CF6,2188,0,0,0,0,0,0,1632,556,Muse:556
+temporal,card v1,Human,CF7,2237,0,0,0,0,0,0,1661,576,Muse:575 PerplexityComputer:1
+temporal,card v1,Human,CF8,2229,0,0,0,0,0,0,1661,568,Muse:567 PerplexityComputer:1
+temporal,card v1,Human,CF9,2119,0,0,0,0,0,0,1584,535,Muse:535
+temporal,card v1,Human,CF10,2051,0,0,0,0,0,0,1416,635,Muse:634 PerplexityComputer:1
+leave-one-session-out,five-way,Dot,S0,117,114,116,117,117,117,117,0,0,
+leave-one-session-out,five-way,Dot,S1,130,124,125,128,128,129,129,0,1,PerplexityComputer:1
+leave-one-session-out,five-way,Dot,S2,260,249,260,260,260,260,260,0,0,
+leave-one-session-out,five-way,Dot,S3,130,117,129,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S4,208,204,208,208,208,207,207,0,1,GrokBot:1
+leave-one-session-out,five-way,Dot,S5,130,123,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S6,130,118,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S7,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S8,130,125,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S9,130,129,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S10,130,110,129,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S11,130,125,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S12,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S13,130,121,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S14,130,124,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S15,156,156,156,156,156,156,156,0,0,
+leave-one-session-out,five-way,Dot,S16,130,127,130,129,129,129,127,3,0,
+leave-one-session-out,five-way,Dot,S17,130,128,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,Dot,S18,130,119,129,130,130,130,130,0,0,
+leave-one-session-out,five-way,GrokBot,S0,130,113,128,128,128,130,130,0,0,
+leave-one-session-out,five-way,GrokBot,S1,130,93,126,125,125,130,129,1,0,
+leave-one-session-out,five-way,GrokBot,S2,130,96,127,127,127,130,129,1,0,
+leave-one-session-out,five-way,GrokBot,S3,130,106,127,127,127,130,130,0,0,
+leave-one-session-out,five-way,GrokBot,S4,130,105,127,127,127,130,130,0,0,
+leave-one-session-out,five-way,GrokBot,S5,130,103,127,127,127,130,130,0,0,
+leave-one-session-out,five-way,GrokBot,S6,130,95,127,127,127,130,130,0,0,
+leave-one-session-out,five-way,GrokBot,S7,130,97,128,128,127,130,129,1,0,
+leave-one-session-out,five-way,GrokBot,S8,130,104,127,128,127,130,130,0,0,
+leave-one-session-out,five-way,GrokBot,S9,130,100,127,127,127,130,130,0,0,
+leave-one-session-out,five-way,GrokBot,S10,130,96,125,127,127,130,129,1,0,
+leave-one-session-out,five-way,Muse,S0,130,128,128,129,130,130,128,2,0,
+leave-one-session-out,five-way,Muse,S1,130,23,0,0,0,0,0,51,79,Human:79
+leave-one-session-out,five-way,Muse,S2,130,122,125,127,130,130,130,0,0,
+leave-one-session-out,five-way,Muse,S3,130,122,126,127,130,130,130,0,0,
+leave-one-session-out,five-way,Muse,S4,130,126,127,127,130,130,130,0,0,
+leave-one-session-out,five-way,Muse,S5,130,122,126,125,127,128,128,0,2,Human:2
+leave-one-session-out,five-way,Muse,S6,130,120,125,128,129,129,129,0,1,Human:1
+leave-one-session-out,five-way,Muse,S7,130,127,123,126,128,129,129,0,1,Human:1
+leave-one-session-out,five-way,Muse,S8,130,122,120,123,128,130,129,1,0,
+leave-one-session-out,five-way,Muse,S9,130,123,126,125,128,129,128,1,1,Human:1
+leave-one-session-out,five-way,Muse,S10,130,122,124,125,129,129,129,0,1,Human:1
+leave-one-session-out,five-way,PerplexityComputer,S0,130,124,129,130,130,130,126,4,0,
+leave-one-session-out,five-way,PerplexityComputer,S1,130,124,129,130,130,130,128,2,0,
+leave-one-session-out,five-way,PerplexityComputer,S2,130,129,129,130,130,130,130,0,0,
+leave-one-session-out,five-way,PerplexityComputer,S3,130,127,130,130,130,130,129,1,0,
+leave-one-session-out,five-way,PerplexityComputer,S5,130,130,129,130,130,130,130,0,0,
+leave-one-session-out,five-way,PerplexityComputer,S6,117,112,115,117,117,117,88,29,0,
+leave-one-session-out,five-way,PerplexityComputer,S7,130,129,130,130,130,130,129,1,0,
+leave-one-session-out,five-way,PerplexityComputer,S8,130,127,130,130,130,130,130,0,0,
+leave-one-session-out,five-way,PerplexityComputer,S10,130,127,130,130,130,130,128,2,0,
+leave-one-session-out,five-way,Human,S0,130,96,108,107,114,116,116,5,9,Muse:9
+leave-one-session-out,five-way,Human,CF1,2279,1674,1896,2017,2042,2053,2030,48,201,Muse:199 PerplexityComputer:2
+leave-one-session-out,five-way,Human,CF2,2161,1539,1724,1819,1868,1879,1809,111,241,Muse:240 PerplexityComputer:1
+leave-one-session-out,five-way,Human,CF3,2174,1604,1858,1956,1991,1995,1972,44,158,Muse:157 PerplexityComputer:1
+leave-one-session-out,five-way,Human,CF4,2223,1712,1853,1955,1991,1995,1963,71,189,Muse:189
+leave-one-session-out,five-way,Human,CF5,2102,1292,1590,1747,1815,1821,1800,72,230,Muse:230
+leave-one-session-out,five-way,Human,CF6,2188,1494,1807,1905,1965,1975,1958,49,181,Muse:181
+leave-one-session-out,five-way,Human,CF7,2237,1567,1827,1919,1960,1970,1952,53,232,Muse:231 PerplexityComputer:1
+leave-one-session-out,five-way,Human,CF8,2229,1620,1863,1970,2016,2031,2007,60,162,Muse:161 PerplexityComputer:1
+leave-one-session-out,five-way,Human,CF9,2119,1478,1704,1833,1878,1880,1849,71,199,Muse:199
+leave-one-session-out,five-way,Human,CF10,2051,1505,1717,1782,1812,1818,1797,69,185,Muse:184 PerplexityComputer:1
+leave-one-session-out,no Shift table,Dot,S0,117,114,116,117,117,117,117,0,0,
+leave-one-session-out,no Shift table,Dot,S1,130,124,125,128,128,129,129,0,1,PerplexityComputer:1
+leave-one-session-out,no Shift table,Dot,S2,260,249,260,260,260,260,260,0,0,
+leave-one-session-out,no Shift table,Dot,S3,130,117,129,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S4,208,204,208,208,208,207,207,0,1,GrokBot:1
+leave-one-session-out,no Shift table,Dot,S5,130,123,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S6,130,118,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S7,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S8,130,125,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S9,130,129,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S10,130,110,129,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S11,130,125,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S12,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S13,130,121,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S14,130,124,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S15,156,156,156,156,156,156,156,0,0,
+leave-one-session-out,no Shift table,Dot,S16,130,127,130,129,129,129,127,3,0,
+leave-one-session-out,no Shift table,Dot,S17,130,128,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,Dot,S18,130,119,129,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,GrokBot,S0,130,113,128,128,128,130,130,0,0,
+leave-one-session-out,no Shift table,GrokBot,S1,130,92,126,125,125,130,129,1,0,
+leave-one-session-out,no Shift table,GrokBot,S2,130,94,127,127,127,130,129,1,0,
+leave-one-session-out,no Shift table,GrokBot,S3,130,104,127,127,127,130,130,0,0,
+leave-one-session-out,no Shift table,GrokBot,S4,130,105,127,127,127,130,130,0,0,
+leave-one-session-out,no Shift table,GrokBot,S5,130,102,127,127,127,130,130,0,0,
+leave-one-session-out,no Shift table,GrokBot,S6,130,95,127,127,127,130,130,0,0,
+leave-one-session-out,no Shift table,GrokBot,S7,130,97,128,128,127,130,129,1,0,
+leave-one-session-out,no Shift table,GrokBot,S8,130,104,127,128,127,130,130,0,0,
+leave-one-session-out,no Shift table,GrokBot,S9,130,99,127,127,127,130,130,0,0,
+leave-one-session-out,no Shift table,GrokBot,S10,130,96,127,127,127,130,129,1,0,
+leave-one-session-out,no Shift table,Muse,S0,130,123,126,129,130,130,128,2,0,
+leave-one-session-out,no Shift table,Muse,S1,130,23,0,0,0,0,0,51,79,Human:79
+leave-one-session-out,no Shift table,Muse,S2,130,105,108,118,130,130,130,0,0,
+leave-one-session-out,no Shift table,Muse,S3,130,111,123,123,130,130,130,0,0,
+leave-one-session-out,no Shift table,Muse,S4,130,113,108,125,130,130,130,0,0,
+leave-one-session-out,no Shift table,Muse,S5,130,109,114,121,126,128,128,0,2,Human:2
+leave-one-session-out,no Shift table,Muse,S6,130,102,109,120,129,129,129,0,1,Human:1
+leave-one-session-out,no Shift table,Muse,S7,130,118,113,119,129,128,128,0,2,Human:2
+leave-one-session-out,no Shift table,Muse,S8,130,111,106,119,129,129,128,1,1,Human:1
+leave-one-session-out,no Shift table,Muse,S9,130,115,119,117,127,129,128,2,0,
+leave-one-session-out,no Shift table,Muse,S10,130,112,113,123,130,130,130,0,0,
+leave-one-session-out,no Shift table,PerplexityComputer,S0,130,124,129,130,130,130,126,4,0,
+leave-one-session-out,no Shift table,PerplexityComputer,S1,130,124,129,130,130,130,128,2,0,
+leave-one-session-out,no Shift table,PerplexityComputer,S2,130,129,129,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,PerplexityComputer,S3,130,127,130,130,130,130,129,1,0,
+leave-one-session-out,no Shift table,PerplexityComputer,S5,130,130,129,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,PerplexityComputer,S6,117,112,115,117,117,117,88,29,0,
+leave-one-session-out,no Shift table,PerplexityComputer,S7,130,129,130,130,130,130,129,1,0,
+leave-one-session-out,no Shift table,PerplexityComputer,S8,130,127,130,130,130,130,130,0,0,
+leave-one-session-out,no Shift table,PerplexityComputer,S10,130,127,130,130,130,130,128,2,0,
+leave-one-session-out,no Shift table,Human,S0,130,46,78,78,94,92,92,29,9,Muse:9
+leave-one-session-out,no Shift table,Human,CF1,2279,1549,1817,1944,1979,1995,1973,80,226,Muse:224 PerplexityComputer:2
+leave-one-session-out,no Shift table,Human,CF2,2161,1425,1656,1753,1800,1816,1746,156,259,Muse:258 PerplexityComputer:1
+leave-one-session-out,no Shift table,Human,CF3,2174,1471,1788,1899,1941,1949,1927,75,172,Muse:171 PerplexityComputer:1
+leave-one-session-out,no Shift table,Human,CF4,2223,1596,1783,1897,1935,1942,1912,109,202,Muse:202
+leave-one-session-out,no Shift table,Human,CF5,2102,1123,1506,1676,1751,1760,1739,126,237,Muse:237
+leave-one-session-out,no Shift table,Human,CF6,2188,1365,1739,1841,1906,1918,1903,88,197,Muse:197
+leave-one-session-out,no Shift table,Human,CF7,2237,1414,1746,1850,1906,1916,1898,89,250,Muse:249 PerplexityComputer:1
+leave-one-session-out,no Shift table,Human,CF8,2229,1504,1801,1924,1965,1986,1961,102,166,Muse:165 PerplexityComputer:1
+leave-one-session-out,no Shift table,Human,CF9,2119,1355,1634,1753,1808,1814,1784,123,212,Muse:212
+leave-one-session-out,no Shift table,Human,CF10,2051,1408,1649,1723,1747,1758,1738,114,199,Muse:198 PerplexityComputer:1
+leave-one-session-out,no profile check,Dot,S0,117,114,116,117,117,117,117,0,0,
+leave-one-session-out,no profile check,Dot,S1,130,124,125,128,128,129,129,0,1,PerplexityComputer:1
+leave-one-session-out,no profile check,Dot,S2,260,249,260,260,260,260,260,0,0,
+leave-one-session-out,no profile check,Dot,S3,130,117,129,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S4,208,204,208,208,208,207,207,0,1,GrokBot:1
+leave-one-session-out,no profile check,Dot,S5,130,123,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S6,130,118,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S7,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S8,130,125,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S9,130,129,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S10,130,110,129,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S11,130,125,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S12,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S13,130,121,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S14,130,124,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S15,156,156,156,156,156,156,156,0,0,
+leave-one-session-out,no profile check,Dot,S16,130,127,130,129,129,129,129,0,1,PerplexityComputer:1
+leave-one-session-out,no profile check,Dot,S17,130,128,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Dot,S18,130,119,129,130,130,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S0,130,113,128,128,128,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S1,130,93,126,125,125,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S2,130,96,127,127,127,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S3,130,106,127,127,127,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S4,130,105,127,127,127,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S5,130,103,127,127,127,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S6,130,95,127,127,127,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S7,130,97,128,128,127,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S8,130,104,127,128,127,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S9,130,100,127,127,127,130,130,0,0,
+leave-one-session-out,no profile check,GrokBot,S10,130,96,125,127,127,130,130,0,0,
+leave-one-session-out,no profile check,Muse,S0,130,128,128,129,130,130,130,0,0,
+leave-one-session-out,no profile check,Muse,S1,130,23,0,0,0,0,0,0,130,Human:130
+leave-one-session-out,no profile check,Muse,S2,130,122,125,127,130,130,130,0,0,
+leave-one-session-out,no profile check,Muse,S3,130,122,126,127,130,130,130,0,0,
+leave-one-session-out,no profile check,Muse,S4,130,126,127,127,130,130,130,0,0,
+leave-one-session-out,no profile check,Muse,S5,130,122,126,125,127,128,128,0,2,Human:2
+leave-one-session-out,no profile check,Muse,S6,130,120,125,128,129,129,129,0,1,Human:1
+leave-one-session-out,no profile check,Muse,S7,130,127,123,126,128,129,129,0,1,Human:1
+leave-one-session-out,no profile check,Muse,S8,130,122,120,123,128,130,130,0,0,
+leave-one-session-out,no profile check,Muse,S9,130,123,126,125,128,129,129,0,1,Human:1
+leave-one-session-out,no profile check,Muse,S10,130,122,124,125,129,129,129,0,1,Human:1
+leave-one-session-out,no profile check,PerplexityComputer,S0,130,124,129,130,130,130,130,0,0,
+leave-one-session-out,no profile check,PerplexityComputer,S1,130,124,129,130,130,130,130,0,0,
+leave-one-session-out,no profile check,PerplexityComputer,S2,130,129,129,130,130,130,130,0,0,
+leave-one-session-out,no profile check,PerplexityComputer,S3,130,127,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,PerplexityComputer,S5,130,130,129,130,130,130,130,0,0,
+leave-one-session-out,no profile check,PerplexityComputer,S6,117,112,115,117,117,117,117,0,0,
+leave-one-session-out,no profile check,PerplexityComputer,S7,130,129,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,PerplexityComputer,S8,130,127,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,PerplexityComputer,S10,130,127,130,130,130,130,130,0,0,
+leave-one-session-out,no profile check,Human,S0,130,96,108,107,114,116,116,0,14,Muse:14
+leave-one-session-out,no profile check,Human,CF1,2279,1674,1896,2017,2042,2053,2053,0,226,Muse:224 PerplexityComputer:2
+leave-one-session-out,no profile check,Human,CF2,2161,1539,1724,1819,1868,1879,1879,0,282,Muse:281 PerplexityComputer:1
+leave-one-session-out,no profile check,Human,CF3,2174,1604,1858,1956,1991,1995,1995,0,179,Muse:178 PerplexityComputer:1
+leave-one-session-out,no profile check,Human,CF4,2223,1712,1853,1955,1991,1995,1995,0,228,Muse:228
+leave-one-session-out,no profile check,Human,CF5,2102,1292,1590,1747,1815,1821,1821,0,281,Muse:281
+leave-one-session-out,no profile check,Human,CF6,2188,1494,1807,1905,1965,1975,1975,0,213,Muse:213
+leave-one-session-out,no profile check,Human,CF7,2237,1567,1827,1919,1960,1970,1970,0,267,Muse:266 PerplexityComputer:1
+leave-one-session-out,no profile check,Human,CF8,2229,1620,1863,1970,2016,2031,2031,0,198,Muse:196 GrokBot:1 PerplexityComputer:1
+leave-one-session-out,no profile check,Human,CF9,2119,1478,1704,1833,1878,1880,1880,0,239,Muse:239
+leave-one-session-out,no profile check,Human,CF10,2051,1505,1717,1782,1812,1818,1818,0,233,Muse:232 PerplexityComputer:1
+leave-one-session-out,site prior 99% human,Dot,S0,117,83,115,116,117,106,106,11,0,
+leave-one-session-out,site prior 99% human,Dot,S1,130,67,108,90,104,84,84,46,0,
+leave-one-session-out,site prior 99% human,Dot,S2,260,123,259,260,260,237,237,23,0,
+leave-one-session-out,site prior 99% human,Dot,S3,130,40,129,129,130,116,116,14,0,
+leave-one-session-out,site prior 99% human,Dot,S4,208,115,207,207,208,179,179,28,1,GrokBot:1
+leave-one-session-out,site prior 99% human,Dot,S5,130,51,130,129,130,116,116,14,0,
+leave-one-session-out,site prior 99% human,Dot,S6,130,42,130,130,130,118,118,12,0,
+leave-one-session-out,site prior 99% human,Dot,S7,130,106,130,130,130,119,119,11,0,
+leave-one-session-out,site prior 99% human,Dot,S8,130,62,129,127,130,118,118,12,0,
+leave-one-session-out,site prior 99% human,Dot,S9,130,95,129,129,130,120,120,10,0,
+leave-one-session-out,site prior 99% human,Dot,S10,130,19,128,128,129,111,111,19,0,
+leave-one-session-out,site prior 99% human,Dot,S11,130,73,130,130,130,120,120,10,0,
+leave-one-session-out,site prior 99% human,Dot,S12,130,95,130,130,130,119,119,11,0,
+leave-one-session-out,site prior 99% human,Dot,S13,130,35,130,130,130,111,111,19,0,
+leave-one-session-out,site prior 99% human,Dot,S14,130,60,128,128,130,111,111,19,0,
+leave-one-session-out,site prior 99% human,Dot,S15,156,116,155,154,156,144,144,12,0,
+leave-one-session-out,site prior 99% human,Dot,S16,130,75,122,123,124,114,114,16,0,
+leave-one-session-out,site prior 99% human,Dot,S17,130,79,127,129,130,114,114,16,0,
+leave-one-session-out,site prior 99% human,Dot,S18,130,51,129,128,129,117,117,13,0,
+leave-one-session-out,site prior 99% human,GrokBot,S0,130,113,128,128,128,130,130,0,0,
+leave-one-session-out,site prior 99% human,GrokBot,S1,130,92,124,125,125,130,129,1,0,
+leave-one-session-out,site prior 99% human,GrokBot,S2,130,96,126,127,127,130,129,1,0,
+leave-one-session-out,site prior 99% human,GrokBot,S3,130,104,127,127,127,130,130,0,0,
+leave-one-session-out,site prior 99% human,GrokBot,S4,130,105,127,127,127,130,130,0,0,
+leave-one-session-out,site prior 99% human,GrokBot,S5,130,103,127,127,127,130,130,0,0,
+leave-one-session-out,site prior 99% human,GrokBot,S6,130,95,126,126,126,130,130,0,0,
+leave-one-session-out,site prior 99% human,GrokBot,S7,130,97,126,126,127,130,129,1,0,
+leave-one-session-out,site prior 99% human,GrokBot,S8,130,104,127,127,127,130,130,0,0,
+leave-one-session-out,site prior 99% human,GrokBot,S9,130,100,127,127,127,130,130,0,0,
+leave-one-session-out,site prior 99% human,GrokBot,S10,130,96,125,125,126,130,129,1,0,
+leave-one-session-out,site prior 99% human,Muse,S0,130,0,0,0,0,0,0,104,26,Human:26
+leave-one-session-out,site prior 99% human,Muse,S1,130,0,0,0,0,0,0,51,79,Human:79
+leave-one-session-out,site prior 99% human,Muse,S2,130,0,0,0,0,0,0,88,42,Human:42
+leave-one-session-out,site prior 99% human,Muse,S3,130,0,0,0,0,0,0,77,53,Human:53
+leave-one-session-out,site prior 99% human,Muse,S4,130,0,0,0,0,0,0,84,46,Human:46
+leave-one-session-out,site prior 99% human,Muse,S5,130,0,0,0,0,0,0,75,55,Human:55
+leave-one-session-out,site prior 99% human,Muse,S6,130,0,0,0,0,0,0,79,51,Human:51
+leave-one-session-out,site prior 99% human,Muse,S7,130,0,0,0,0,0,0,76,54,Human:54
+leave-one-session-out,site prior 99% human,Muse,S8,130,0,0,0,0,0,0,80,50,Human:50
+leave-one-session-out,site prior 99% human,Muse,S9,130,0,0,0,0,0,0,83,47,Human:47
+leave-one-session-out,site prior 99% human,Muse,S10,130,0,0,0,0,0,0,87,43,Human:43
+leave-one-session-out,site prior 99% human,PerplexityComputer,S0,130,117,116,109,119,101,98,32,0,
+leave-one-session-out,site prior 99% human,PerplexityComputer,S1,130,116,117,111,121,105,103,27,0,
+leave-one-session-out,site prior 99% human,PerplexityComputer,S2,130,121,120,116,125,108,108,22,0,
+leave-one-session-out,site prior 99% human,PerplexityComputer,S3,130,123,124,118,126,106,106,24,0,
+leave-one-session-out,site prior 99% human,PerplexityComputer,S5,130,113,124,118,121,103,103,27,0,
+leave-one-session-out,site prior 99% human,PerplexityComputer,S6,117,106,101,90,110,93,65,52,0,
+leave-one-session-out,site prior 99% human,PerplexityComputer,S7,130,123,125,119,126,107,107,23,0,
+leave-one-session-out,site prior 99% human,PerplexityComputer,S8,130,124,122,115,128,110,110,20,0,
+leave-one-session-out,site prior 99% human,PerplexityComputer,S10,130,122,116,114,122,103,103,27,0,
+leave-one-session-out,site prior 99% human,Human,S0,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,site prior 99% human,Human,CF1,2279,2279,2279,2279,2279,2279,2256,23,0,
+leave-one-session-out,site prior 99% human,Human,CF2,2161,2159,2160,2161,2161,2161,2089,72,0,
+leave-one-session-out,site prior 99% human,Human,CF3,2174,2173,2174,2174,2174,2174,2150,24,0,
+leave-one-session-out,site prior 99% human,Human,CF4,2223,2220,2223,2223,2223,2223,2190,33,0,
+leave-one-session-out,site prior 99% human,Human,CF5,2102,2101,2102,2102,2102,2102,2080,22,0,
+leave-one-session-out,site prior 99% human,Human,CF6,2188,2188,2188,2188,2188,2188,2171,17,0,
+leave-one-session-out,site prior 99% human,Human,CF7,2237,2235,2237,2237,2237,2237,2216,21,0,
+leave-one-session-out,site prior 99% human,Human,CF8,2229,2224,2228,2228,2229,2229,2201,28,0,
+leave-one-session-out,site prior 99% human,Human,CF9,2119,2119,2119,2119,2119,2119,2085,34,0,
+leave-one-session-out,site prior 99% human,Human,CF10,2051,2050,2051,2051,2051,2051,2028,23,0,
+leave-one-session-out,hybrid,Dot,S0,117,114,116,116,117,117,117,0,0,
+leave-one-session-out,hybrid,Dot,S1,130,124,124,124,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S2,260,249,260,260,260,260,260,0,0,
+leave-one-session-out,hybrid,Dot,S3,130,117,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S4,208,204,207,207,208,207,207,0,1,GrokBot:1
+leave-one-session-out,hybrid,Dot,S5,130,123,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S6,130,118,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S7,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S8,130,125,128,128,129,129,129,1,0,
+leave-one-session-out,hybrid,Dot,S9,130,129,129,129,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S10,130,110,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S11,130,125,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S12,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S13,130,121,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S14,130,124,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S15,156,156,156,156,156,156,156,0,0,
+leave-one-session-out,hybrid,Dot,S16,130,127,127,127,130,130,127,3,0,
+leave-one-session-out,hybrid,Dot,S17,130,128,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,Dot,S18,130,119,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,GrokBot,S0,130,113,128,128,128,130,130,0,0,
+leave-one-session-out,hybrid,GrokBot,S1,130,92,125,125,125,130,129,1,0,
+leave-one-session-out,hybrid,GrokBot,S2,130,94,127,127,127,130,129,1,0,
+leave-one-session-out,hybrid,GrokBot,S3,130,104,127,127,127,130,130,0,0,
+leave-one-session-out,hybrid,GrokBot,S4,130,105,127,127,127,130,130,0,0,
+leave-one-session-out,hybrid,GrokBot,S5,130,102,127,127,127,130,130,0,0,
+leave-one-session-out,hybrid,GrokBot,S6,130,95,127,127,127,130,130,0,0,
+leave-one-session-out,hybrid,GrokBot,S7,130,97,127,127,127,130,129,1,0,
+leave-one-session-out,hybrid,GrokBot,S8,130,104,127,127,127,130,130,0,0,
+leave-one-session-out,hybrid,GrokBot,S9,130,99,127,127,127,130,130,0,0,
+leave-one-session-out,hybrid,GrokBot,S10,130,96,127,127,127,130,129,1,0,
+leave-one-session-out,hybrid,Muse,S0,130,123,123,123,129,130,128,2,0,
+leave-one-session-out,hybrid,Muse,S1,130,23,0,0,0,0,0,51,79,Human:79
+leave-one-session-out,hybrid,Muse,S2,130,122,125,126,130,130,130,0,0,
+leave-one-session-out,hybrid,Muse,S3,130,122,126,127,130,130,130,0,0,
+leave-one-session-out,hybrid,Muse,S4,130,126,127,127,130,130,130,0,0,
+leave-one-session-out,hybrid,Muse,S5,130,122,126,125,127,128,128,0,2,Human:2
+leave-one-session-out,hybrid,Muse,S6,130,120,125,128,129,129,129,0,1,Human:1
+leave-one-session-out,hybrid,Muse,S7,130,127,123,126,128,129,129,0,1,Human:1
+leave-one-session-out,hybrid,Muse,S8,130,122,120,123,128,130,129,1,0,
+leave-one-session-out,hybrid,Muse,S9,130,123,124,123,128,129,128,1,1,Human:1
+leave-one-session-out,hybrid,Muse,S10,130,122,124,125,129,129,129,0,1,Human:1
+leave-one-session-out,hybrid,PerplexityComputer,S0,130,124,124,124,130,130,126,4,0,
+leave-one-session-out,hybrid,PerplexityComputer,S1,130,124,124,124,129,129,127,3,0,
+leave-one-session-out,hybrid,PerplexityComputer,S2,130,129,129,129,130,130,130,0,0,
+leave-one-session-out,hybrid,PerplexityComputer,S3,130,127,127,127,130,130,129,1,0,
+leave-one-session-out,hybrid,PerplexityComputer,S5,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,hybrid,PerplexityComputer,S6,117,112,112,112,117,117,88,29,0,
+leave-one-session-out,hybrid,PerplexityComputer,S7,130,125,125,125,129,130,129,1,0,
+leave-one-session-out,hybrid,PerplexityComputer,S8,130,127,127,127,130,130,130,0,0,
+leave-one-session-out,hybrid,PerplexityComputer,S10,130,127,127,127,130,130,128,2,0,
+leave-one-session-out,hybrid,Human,S0,130,96,108,107,114,116,116,5,9,Muse:9
+leave-one-session-out,hybrid,Human,CF1,2279,1673,1887,2005,2039,2050,2027,51,201,Muse:199 PerplexityComputer:2
+leave-one-session-out,hybrid,Human,CF2,2161,1538,1723,1816,1866,1878,1809,112,240,Muse:240
+leave-one-session-out,hybrid,Human,CF3,2174,1604,1851,1946,1989,1993,1970,46,158,Muse:157 PerplexityComputer:1
+leave-one-session-out,hybrid,Human,CF4,2223,1712,1850,1949,1989,1994,1962,73,188,Muse:188
+leave-one-session-out,hybrid,Human,CF5,2102,1290,1583,1738,1811,1818,1797,75,230,Muse:230
+leave-one-session-out,hybrid,Human,CF6,2188,1491,1799,1896,1961,1971,1954,53,181,Muse:181
+leave-one-session-out,hybrid,Human,CF7,2237,1567,1817,1908,1957,1967,1949,56,232,Muse:231 PerplexityComputer:1
+leave-one-session-out,hybrid,Human,CF8,2229,1619,1848,1950,2009,2027,2004,65,160,Muse:159 PerplexityComputer:1
+leave-one-session-out,hybrid,Human,CF9,2119,1478,1701,1830,1876,1878,1847,73,199,Muse:198 PerplexityComputer:1
+leave-one-session-out,hybrid,Human,CF10,2051,1504,1712,1774,1807,1814,1794,71,186,Muse:184 PerplexityComputer:1 Dot:1
+leave-one-session-out,card v1,Dot,S0,117,114,116,116,117,117,117,0,0,
+leave-one-session-out,card v1,Dot,S1,130,124,124,124,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S2,260,249,260,260,260,260,260,0,0,
+leave-one-session-out,card v1,Dot,S3,130,117,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S4,208,204,207,207,208,207,207,0,1,GrokBot:1
+leave-one-session-out,card v1,Dot,S5,130,123,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S6,130,118,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S7,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S8,130,125,128,128,129,129,129,1,0,
+leave-one-session-out,card v1,Dot,S9,130,129,129,129,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S10,130,110,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S11,130,125,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S12,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S13,130,121,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S14,130,124,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S15,156,156,156,156,156,156,156,0,0,
+leave-one-session-out,card v1,Dot,S16,130,127,127,127,130,130,127,3,0,
+leave-one-session-out,card v1,Dot,S17,130,128,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Dot,S18,130,119,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,GrokBot,S0,130,113,128,128,128,130,130,0,0,
+leave-one-session-out,card v1,GrokBot,S1,130,92,125,125,125,130,129,1,0,
+leave-one-session-out,card v1,GrokBot,S2,130,94,127,127,127,130,129,1,0,
+leave-one-session-out,card v1,GrokBot,S3,130,104,127,127,127,130,130,0,0,
+leave-one-session-out,card v1,GrokBot,S4,130,105,127,127,127,130,130,0,0,
+leave-one-session-out,card v1,GrokBot,S5,130,102,127,127,127,130,130,0,0,
+leave-one-session-out,card v1,GrokBot,S6,130,95,127,127,127,130,130,0,0,
+leave-one-session-out,card v1,GrokBot,S7,130,97,127,127,127,130,129,1,0,
+leave-one-session-out,card v1,GrokBot,S8,130,104,127,127,127,130,130,0,0,
+leave-one-session-out,card v1,GrokBot,S9,130,99,127,127,127,130,130,0,0,
+leave-one-session-out,card v1,GrokBot,S10,130,96,127,127,127,130,129,1,0,
+leave-one-session-out,card v1,Muse,S0,130,123,123,123,129,130,128,2,0,
+leave-one-session-out,card v1,Muse,S1,130,130,130,130,130,130,0,130,0,
+leave-one-session-out,card v1,Muse,S2,130,129,129,129,130,130,130,0,0,
+leave-one-session-out,card v1,Muse,S3,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Muse,S4,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Muse,S5,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Muse,S6,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Muse,S7,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,Muse,S8,130,130,130,130,130,130,129,1,0,
+leave-one-session-out,card v1,Muse,S9,130,128,128,128,130,130,129,1,0,
+leave-one-session-out,card v1,Muse,S10,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,PerplexityComputer,S0,130,124,124,124,130,130,126,4,0,
+leave-one-session-out,card v1,PerplexityComputer,S1,130,124,124,124,129,129,127,3,0,
+leave-one-session-out,card v1,PerplexityComputer,S2,130,129,129,129,130,130,130,0,0,
+leave-one-session-out,card v1,PerplexityComputer,S3,130,127,127,127,130,130,129,1,0,
+leave-one-session-out,card v1,PerplexityComputer,S5,130,130,130,130,130,130,130,0,0,
+leave-one-session-out,card v1,PerplexityComputer,S6,117,112,112,112,117,117,88,29,0,
+leave-one-session-out,card v1,PerplexityComputer,S7,130,125,125,125,129,130,129,1,0,
+leave-one-session-out,card v1,PerplexityComputer,S8,130,127,127,127,130,130,130,0,0,
+leave-one-session-out,card v1,PerplexityComputer,S10,130,127,127,127,130,130,128,2,0,
+leave-one-session-out,card v1,Human,S0,130,0,0,0,0,0,0,115,15,Muse:15
+leave-one-session-out,card v1,Human,CF1,2279,0,0,0,0,0,0,1267,1012,Muse:1010 PerplexityComputer:2
+leave-one-session-out,card v1,Human,CF2,2161,0,0,0,0,0,0,1189,972,Muse:972
+leave-one-session-out,card v1,Human,CF3,2174,0,0,0,0,0,0,1310,864,Muse:863 PerplexityComputer:1
+leave-one-session-out,card v1,Human,CF4,2223,0,0,0,0,0,0,1155,1068,Muse:1068
+leave-one-session-out,card v1,Human,CF5,2102,0,0,0,0,0,0,1271,831,Muse:831
+leave-one-session-out,card v1,Human,CF6,2188,0,0,0,0,0,0,1244,944,Muse:944
+leave-one-session-out,card v1,Human,CF7,2237,0,0,0,0,0,0,1337,900,Muse:899 PerplexityComputer:1
+leave-one-session-out,card v1,Human,CF8,2229,0,0,0,0,0,0,1288,941,Muse:940 PerplexityComputer:1
+leave-one-session-out,card v1,Human,CF9,2119,0,0,0,0,0,0,1241,878,Muse:877 PerplexityComputer:1
+leave-one-session-out,card v1,Human,CF10,2051,0,0,0,0,0,0,1058,993,Muse:991 PerplexityComputer:1 Dot:1

@@ -1,0 +1,3494 @@
+{
+ "description": "Tells who typed into ONE form field from that field's keystrokes alone, and says how likely each of the five is after every key. Claude and Instinct are outsiders: never used for learning, only to test the \"none of these\" answer. The human class is learned from the 11 Dec Cartographer typist (Human S0) and from the CHI'18 participants converted by convert_human_typing.py (Human C<n>).",
+ "deploy": {
+  "title": "learned on every session of the five classes",
+  "trained_on_groups": {
+   "Dot": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18"
+   ],
+   "GrokBot": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+   ],
+   "Muse": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+   ],
+   "PerplexityComputer": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S10"
+   ],
+   "Human": [
+    "S0",
+    "CF1",
+    "CF2",
+    "CF3",
+    "CF4",
+    "CF5",
+    "CF6",
+    "CF7",
+    "CF8",
+    "CF9",
+    "CF10"
+   ]
+  },
+  "trained_on_fields": 28601,
+  "classes": [
+   "Dot",
+   "GrokBot",
+   "Muse",
+   "PerplexityComputer",
+   "Human"
+  ],
+  "rules": [
+   "1. For each character key, look up its points in the hold, pause and Shift tables (the pause is the one after the key, so it is added with the next key) and, from the second key on, the fast_iki_mh table for the press-to-press interval from the previous character key (only Human has points there: its log-likelihood ratio against Muse); add them up per class.",
+   "2. At the end of the field, add the points of the 'end' table.",
+   "3. Confidence: divide the points by the temperature for the number of keys so far, add the log prior, and take exp(points) / the sum over the five classes. Once one of GrokBot's tells is seen (a Shift down at most 2 ms before a letter and up 0-3 ms after it, or a last key that is a non-character key held at most 2 ms), GrokBot gets 99.86% and the rest is shared in proportion. The tables below are the raw points (log-probabilities), centred per bin.",
+   "4. The answer is the class with the highest confidence. It is 'none of these' when the keys so far lie outside every profile range of that class (agent profiles as in AgentFingerprint.md; one pooled human profile), or when GrokBot is named without one of its tells by the end of the field."
+  ],
+  "temperature_by_keys_so_far": {
+   "1 key": 1.0057,
+   "2 keys": 1.5295,
+   "3 keys": 2.6751,
+   "4-5 keys": 4.0685,
+   "6-7 keys": 6.1877,
+   "8-10 keys": 8.1833,
+   "11+ keys": 16.4595
+  },
+  "grokbot_tell_confidence": 0.9986004198740378,
+  "smoothing_epsilon": 0.001,
+  "prior": {
+   "default": {
+    "Dot": 0.2,
+    "GrokBot": 0.2,
+    "Muse": 0.2,
+    "PerplexityComputer": 0.2,
+    "Human": 0.2
+   },
+   "site_prior_example": {
+    "Dot": 0.0025000000000000022,
+    "GrokBot": 0.0025000000000000022,
+    "Muse": 0.0025000000000000022,
+    "PerplexityComputer": 0.0025000000000000022,
+    "Human": 0.99
+   }
+  },
+  "bins": {
+   "hold_ms_edges": [
+    1,
+    2,
+    3,
+    6,
+    16,
+    31,
+    42,
+    61,
+    91,
+    146
+   ],
+   "pause_ms_edges": [
+    -40,
+    0,
+    5,
+    17,
+    31,
+    47,
+    66,
+    101,
+    151,
+    301
+   ],
+   "shift_lead_ms_edges": [
+    3,
+    71
+   ],
+   "shift_tail_ms_edges": [
+    0,
+    4
+   ],
+   "labels": {
+    "hold": [
+     "0",
+     "1",
+     "2",
+     "3-5",
+     "6-15",
+     "16-30",
+     "31-41",
+     "42-60",
+     "61-90",
+     "91-145",
+     "146+"
+    ],
+    "pause": [
+     "below -40",
+     "-40 to -1",
+     "0-4",
+     "5-16",
+     "17-30",
+     "31-46",
+     "47-65",
+     "66-100",
+     "101-150",
+     "151-300",
+     "301+"
+    ],
+    "shift": [
+     "no Shift",
+     "Shift lead 0-2, tail below 0",
+     "Shift lead 0-2, tail 0-3",
+     "Shift lead 0-2, tail 4+",
+     "Shift lead 3-70, tail below 0",
+     "Shift lead 3-70, tail 0-3",
+     "Shift lead 3-70, tail 4+",
+     "Shift lead 71+, tail below 0",
+     "Shift lead 71+, tail 0-3",
+     "Shift lead 71+, tail 4+"
+    ],
+    "end": [
+     "last key non-character, held 0-2 ms",
+     "any other ending"
+    ],
+    "fast_iki_mh": [
+     "IKI not 21-35 ms",
+     "IKI 21-35 ms"
+    ]
+   },
+   "edge_rule": "a value v is in the first bin whose edge is greater than v (edges are exclusive upper limits)"
+  },
+  "factors": {
+   "hold": "hold time of each character key, ms",
+   "pause": "pause from a character key's release to the next one's press, ms",
+   "shift": "a Shift that went down directly before the character key (lead: Shift down to letter down; tail: letter up to Shift up)",
+   "end": "how the field ends (scored once, at the end of the field)",
+   "fast_iki_mh": "whether two consecutive character keys were pressed 21-35 ms apart; Human's points against Muse only, every other class 0"
+  },
+  "points": {
+   "hold": {
+    "0": {
+     "Dot": -0.757,
+     "GrokBot": 3.017,
+     "Muse": -0.757,
+     "Perplexity": -0.757,
+     "Human": -0.747
+    },
+    "1": {
+     "Dot": 0.817,
+     "GrokBot": 4.66,
+     "Muse": -1.843,
+     "Perplexity": -1.843,
+     "Human": -1.792
+    },
+    "2": {
+     "Dot": 3.474,
+     "GrokBot": 3.036,
+     "Muse": -2.196,
+     "Perplexity": -2.196,
+     "Human": -2.119
+    },
+    "3-5": {
+     "Dot": 4.395,
+     "GrokBot": 1.657,
+     "Muse": -2.042,
+     "Perplexity": -2.042,
+     "Human": -1.968
+    },
+    "6-15": {
+     "Dot": 2.848,
+     "GrokBot": 0.89,
+     "Muse": -1.388,
+     "Perplexity": -1.165,
+     "Human": -1.184
+    },
+    "16-30": {
+     "Dot": -0.563,
+     "GrokBot": -0.554,
+     "Muse": -2.191,
+     "Perplexity": 4.643,
+     "Human": -1.335
+    },
+    "31-41": {
+     "Dot": -1.888,
+     "GrokBot": 0.924,
+     "Muse": -0.034,
+     "Perplexity": 1.458,
+     "Human": -0.46
+    },
+    "42-60": {
+     "Dot": -2.818,
+     "GrokBot": 0.005,
+     "Muse": 2.36,
+     "Perplexity": -0.208,
+     "Human": 0.661
+    },
+    "61-90": {
+     "Dot": -2.953,
+     "GrokBot": -1.491,
+     "Muse": 3.107,
+     "Perplexity": -1.197,
+     "Human": 2.533
+    },
+    "91-145": {
+     "Dot": -2.449,
+     "GrokBot": -2.17,
+     "Muse": 2.58,
+     "Perplexity": -1.577,
+     "Human": 3.615
+    },
+    "146+": {
+     "Dot": -1.21,
+     "GrokBot": -1.353,
+     "Muse": -0.796,
+     "Perplexity": -0.276,
+     "Human": 3.635
+    }
+   },
+   "pause": {
+    "below -40": {
+     "Dot": -1.815,
+     "GrokBot": -1.815,
+     "Muse": 2.936,
+     "Perplexity": -1.815,
+     "Human": 2.51
+    },
+    "-40 to -1": {
+     "Dot": -2.071,
+     "GrokBot": -2.071,
+     "Muse": 3.694,
+     "Perplexity": -2.071,
+     "Human": 2.518
+    },
+    "0-4": {
+     "Dot": -2.733,
+     "GrokBot": 4.061,
+     "Muse": 0.37,
+     "Perplexity": -2.733,
+     "Human": 1.034
+    },
+    "5-16": {
+     "Dot": -2.252,
+     "GrokBot": 1.3,
+     "Muse": 1.147,
+     "Perplexity": -1.256,
+     "Human": 1.061
+    },
+    "17-30": {
+     "Dot": -2.44,
+     "GrokBot": -0.794,
+     "Muse": 0.826,
+     "Perplexity": 2.2,
+     "Human": 0.207
+    },
+    "31-46": {
+     "Dot": -2.485,
+     "GrokBot": -0.191,
+     "Muse": 2.014,
+     "Perplexity": -0.612,
+     "Human": 1.275
+    },
+    "47-65": {
+     "Dot": 2.904,
+     "GrokBot": -1.237,
+     "Muse": 1.005,
+     "Perplexity": -3.161,
+     "Human": 0.49
+    },
+    "66-100": {
+     "Dot": -1.463,
+     "GrokBot": -1.384,
+     "Muse": -0.129,
+     "Perplexity": 2.346,
+     "Human": 0.63
+    },
+    "101-150": {
+     "Dot": -1.385,
+     "GrokBot": -1.482,
+     "Muse": -0.188,
+     "Perplexity": 0.746,
+     "Human": 2.308
+    },
+    "151-300": {
+     "Dot": -1.877,
+     "GrokBot": -2.389,
+     "Muse": 2.169,
+     "Perplexity": -0.405,
+     "Human": 2.502
+    },
+    "301+": {
+     "Dot": -1.122,
+     "GrokBot": -1.519,
+     "Muse": -0.367,
+     "Perplexity": -0.456,
+     "Human": 3.463
+    }
+   },
+   "shift": {
+    "no Shift": {
+     "Dot": 0.055,
+     "GrokBot": -0.063,
+     "Muse": -0.052,
+     "Perplexity": 0.055,
+     "Human": 0.005
+    },
+    "Shift lead 0-2, tail below 0": {
+     "Dot": 0.0,
+     "GrokBot": 0.0,
+     "Muse": 0.0,
+     "Perplexity": 0.0,
+     "Human": 0.0
+    },
+    "Shift lead 0-2, tail 0-3": {
+     "Dot": -0.919,
+     "GrokBot": 3.747,
+     "Muse": -0.943,
+     "Perplexity": -0.943,
+     "Human": -0.943
+    },
+    "Shift lead 0-2, tail 4+": {
+     "Dot": -0.188,
+     "GrokBot": 0.752,
+     "Muse": -0.188,
+     "Perplexity": -0.188,
+     "Human": -0.188
+    },
+    "Shift lead 3-70, tail below 0": {
+     "Dot": -0.196,
+     "GrokBot": -0.196,
+     "Muse": -0.196,
+     "Perplexity": -0.196,
+     "Human": 0.784
+    },
+    "Shift lead 3-70, tail 0-3": {
+     "Dot": -0.284,
+     "GrokBot": 0.952,
+     "Muse": -0.284,
+     "Perplexity": -0.284,
+     "Human": -0.101
+    },
+    "Shift lead 3-70, tail 4+": {
+     "Dot": -1.058,
+     "GrokBot": -0.992,
+     "Muse": 3.573,
+     "Perplexity": -1.058,
+     "Human": -0.465
+    },
+    "Shift lead 71+, tail below 0": {
+     "Dot": -0.703,
+     "GrokBot": -0.703,
+     "Muse": -0.703,
+     "Perplexity": -0.703,
+     "Human": 2.812
+    },
+    "Shift lead 71+, tail 0-3": {
+     "Dot": -0.258,
+     "GrokBot": -0.258,
+     "Muse": -0.258,
+     "Perplexity": -0.258,
+     "Human": 1.031
+    },
+    "Shift lead 71+, tail 4+": {
+     "Dot": -0.519,
+     "GrokBot": -0.519,
+     "Muse": -0.391,
+     "Perplexity": -0.519,
+     "Human": 1.948
+    }
+   },
+   "end": {
+    "last key non-character, held 0-2 ms": {
+     "Dot": -1.375,
+     "GrokBot": 5.501,
+     "Muse": -1.375,
+     "Perplexity": -1.375,
+     "Human": -1.375
+    },
+    "any other ending": {
+     "Dot": 0.686,
+     "GrokBot": -2.743,
+     "Muse": 0.686,
+     "Perplexity": 0.686,
+     "Human": 0.686
+    }
+   },
+   "fast_iki_mh": {
+    "IKI not 21-35 ms": {
+     "Dot": -0.028,
+     "GrokBot": -0.028,
+     "Muse": -0.028,
+     "Perplexity": -0.028,
+     "Human": 0.111
+    },
+    "IKI 21-35 ms": {
+     "Dot": 0.663,
+     "GrokBot": 0.663,
+     "Muse": 0.663,
+     "Perplexity": 0.663,
+     "Human": -2.653
+    }
+   }
+  },
+  "log_probabilities": {
+   "Dot": {
+    "hold": [
+     -6.918695,
+     -4.259,
+     -1.248532,
+     -0.481151,
+     -2.68343,
+     -5.290554,
+     -6.460722,
+     -6.594606,
+     -6.620098,
+     -6.809161,
+     -6.775162
+    ],
+    "pause": [
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.488826,
+     -6.21615,
+     -6.563463,
+     -0.031508,
+     -4.116584,
+     -5.665418,
+     -6.333927,
+     -6.449042
+    ],
+    "shift": [
+     -0.008975,
+     -6.917706,
+     -6.893719,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706
+    ],
+    "end": [
+     -6.909753,
+     -0.000999
+    ],
+    "fast_iki_mh": [
+     0.0,
+     0.0
+    ]
+   },
+   "GrokBot": {
+    "hold": [
+     -3.145077,
+     -0.415482,
+     -1.687456,
+     -3.219456,
+     -4.641254,
+     -5.281954,
+     -3.648925,
+     -3.772288,
+     -5.157941,
+     -6.530106,
+     -6.918695
+    ],
+    "pause": [
+     -6.918695,
+     -6.918695,
+     -0.125163,
+     -2.937295,
+     -4.570509,
+     -4.269121,
+     -4.172996,
+     -4.037844,
+     -5.762187,
+     -6.846252,
+     -6.846252
+    ],
+    "shift": [
+     -0.127541,
+     -6.917706,
+     -2.227553,
+     -5.97755,
+     -6.917706,
+     -5.681556,
+     -6.852065,
+     -6.917706,
+     -6.917706,
+     -6.917706
+    ],
+    "end": [
+     -0.03294,
+     -3.429482
+    ],
+    "fast_iki_mh": [
+     0.0,
+     0.0
+    ]
+   },
+   "Muse": {
+    "hold": [
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -4.60706,
+     -1.416485,
+     -0.559941,
+     -1.780529,
+     -6.361214
+    ],
+    "pause": [
+     -2.166823,
+     -1.153405,
+     -3.815805,
+     -3.089972,
+     -2.949992,
+     -2.063951,
+     -1.930955,
+     -2.783006,
+     -4.468247,
+     -2.288807,
+     -5.693683
+    ],
+    "shift": [
+     -0.11616,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -2.286593,
+     -6.917706,
+     -6.917706,
+     -6.790469
+    ],
+    "end": [
+     -6.909753,
+     -0.000999
+    ],
+    "fast_iki_mh": [
+     0.0,
+     0.0
+    ]
+   },
+   "PerplexityComputer": {
+    "hold": [
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.696547,
+     -0.084955,
+     -3.114428,
+     -3.98517,
+     -4.864274,
+     -5.937101,
+     -5.841431
+    ],
+    "pause": [
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -5.492473,
+     -1.576072,
+     -4.690309,
+     -6.096548,
+     -0.308274,
+     -3.534635,
+     -4.862452,
+     -5.782979
+    ],
+    "shift": [
+     -0.008951,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706
+    ],
+    "end": [
+     -6.909753,
+     -0.000999
+    ],
+    "fast_iki_mh": [
+     0.0,
+     0.0
+    ]
+   },
+   "Human": {
+    "hold": [
+     -6.908751,
+     -6.867817,
+     -6.841767,
+     -6.845083,
+     -6.715576,
+     -6.063002,
+     -5.032787,
+     -3.115709,
+     -1.134417,
+     -0.744932,
+     -1.930717
+    ],
+    "pause": [
+     -2.593288,
+     -2.329698,
+     -3.152297,
+     -3.175481,
+     -3.569438,
+     -2.803171,
+     -2.445958,
+     -2.023527,
+     -1.972477,
+     -1.955192,
+     -1.863663
+    ],
+    "shift": [
+     -0.058824,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -5.93828,
+     -6.735377,
+     -6.32508,
+     -3.402581,
+     -5.629309,
+     -4.451328
+    ],
+    "end": [
+     -6.909753,
+     -0.000999
+    ],
+    "fast_iki_mh": [
+     0.138176,
+     -3.316617
+    ]
+   }
+  },
+  "four_agent_card": {
+   "title": "the four-agent card (profiles, bands, GrokBot's tells)",
+   "trained_on_sessions": {
+    "Dot": [
+     "S0",
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S7",
+     "S8",
+     "S9",
+     "S10",
+     "S11",
+     "S12",
+     "S13",
+     "S14",
+     "S15",
+     "S16",
+     "S17",
+     "S18"
+    ],
+    "GrokBot": [
+     "S0",
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S7",
+     "S8",
+     "S9",
+     "S10"
+    ],
+    "Muse": [
+     "S0",
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S7",
+     "S8",
+     "S9",
+     "S10"
+    ],
+    "PerplexityComputer": [
+     "S0",
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S6",
+     "S7",
+     "S8",
+     "S10"
+    ]
+   },
+   "trained_on_fields": 6708,
+   "rules": [
+    "1. GrokBot if a Shift goes down at most 2 ms before a letter and comes up 0-3 ms after it,",
+    "   or if the field's last key is a non-character key held at most 2 ms.",
+    "2. Hold time of each character key: GrokBot 0-1 ms | Dot 2-15 ms | PerplexityComputer 16-41 ms | Muse 42 ms or more",
+    "3. GrokBot- or Dot-band keys: a pause of 16 ms or less before the next key means GrokBot, a longer one Dot.",
+    "4. The answer is the majority of the keys so far (a tie goes to the answer seen first).",
+    "5. 'None of these' unless each statistic of the keys so far lies in a range the agent showed in training",
+    "   (ranges from sessions that do not overlap are listed separately):",
+    "   GrokBot: any share of keys in its band; pause median -0.5 to 90.2 ms; pause spread 0 to 41.2 ms; rollover 0.00-0.10; hold SD 0 to 21 ms; Shift lead -2 to 24.2 ms; Shift tail -2 to 8 ms",
+    "   Dot: any share of keys in its band; pause median 45.9 to 123.2 ms; pause spread 0 to 31.9 ms; rollover 0.00-0.10; hold SD 0 to 50 ms; Shift lead -1 to 3 ms; Shift tail -1 to 3 ms",
+    "   PerplexityComputer: at least 23% of keys in its band; pause median 15 to 45.6 ms (S5-S6) or 64.8 to 139.2 ms (S0-S3, S7-S8, S10); pause spread 0 to 20.5 ms; rollover 0.00-0.10; hold SD 0.4 to 126.3 ms; never a Shift before a letter",
+    "   Muse: any share of keys in its band; pause median -55.5 to 90.2 ms (S0, S2-S10) or 249.3 to 325.6 ms (S1); pause spread 0 to 80.3 ms; rollover 0.00-0.93; hold SD 2 to 36.4 ms; Shift lead 13 to 88 ms; Shift tail 6 to 52.8 ms",
+    "6. GrokBot also needs one of its tells by the end of the field (seen in 99.7% of its training fields)."
+   ],
+   "grokbot_tells": {
+    "shift_wrap": {
+     "lead_max_ms": 2,
+     "tail_ms": [
+      0,
+      3
+     ]
+    },
+    "last_key_non_character_hold_max_ms": 2
+   },
+   "hold_order": [
+    "GrokBot",
+    "Dot",
+    "PerplexityComputer",
+    "Muse"
+   ],
+   "hold_cuts_ms": [
+    1.5,
+    15.5,
+    41.5
+   ],
+   "hold_bands": {
+    "GrokBot": "0-1 ms",
+    "Dot": "2-15 ms",
+    "PerplexityComputer": "16-41 ms",
+    "Muse": "42 ms or more"
+   },
+   "pause_cut_ms": 16.5,
+   "pause_decides_between": [
+    "GrokBot",
+    "Dot"
+   ],
+   "vote": "majority of the per-key answers so far; a tie goes to the answer seen first",
+   "profile_rule": "answer 'none of these' when a statistic of the keys so far lies outside every range listed for the agent, or is one the agent never showed; each range is the central 99% of one training session's values over every prefix of every field, widened by 10% or 2 ms, whichever is more (shares by 0.1; the lower limit of a variation by 10% only); ranges that overlap are merged",
+   "tell_required_by_end_of_field": [
+    "GrokBot"
+   ],
+   "tell_share_in_training": {
+    "Dot": 0.0004,
+    "GrokBot": 0.9972,
+    "Muse": 0.0,
+    "PerplexityComputer": 0.0
+   },
+   "profile_statistics": {
+    "band_share": "share of keys whose hold is in the agent's band",
+    "pause_median": "median pause from a key's release to the next key's press",
+    "pause_spread": "median distance of those pauses from their median",
+    "rollover_share": "share of keys pressed before the previous key came up",
+    "hold_sd": "standard deviation of the hold times",
+    "shift_lead_max": "longest time from Shift down to the letter down",
+    "shift_tail_min": "shortest time from the letter up to Shift up (negative: Shift came up first)"
+   },
+   "profiles": {
+    "Dot": {
+     "band_share": [
+      {
+       "range": [
+        -0.1,
+        1.1
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+       ]
+      }
+     ],
+     "pause_median": [
+      {
+       "range": [
+        45.9,
+        123.2
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+       ]
+      }
+     ],
+     "pause_spread": [
+      {
+       "range": [
+        0.0,
+        31.9
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+       ]
+      }
+     ],
+     "rollover_share": [
+      {
+       "range": [
+        -0.1,
+        0.1
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+       ]
+      }
+     ],
+     "hold_sd": [
+      {
+       "range": [
+        0.0,
+        49.953
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+       ]
+      }
+     ],
+     "shift_lead_max": [
+      {
+       "range": [
+        -1.0,
+        3.0
+       ],
+       "sessions": [
+        "S4"
+       ]
+      }
+     ],
+     "shift_tail_min": [
+      {
+       "range": [
+        -1.0,
+        3.0
+       ],
+       "sessions": [
+        "S4"
+       ]
+      }
+     ]
+    },
+    "GrokBot": {
+     "band_share": [
+      {
+       "range": [
+        -0.1,
+        1.1
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "pause_median": [
+      {
+       "range": [
+        -0.5,
+        90.2
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "pause_spread": [
+      {
+       "range": [
+        0.0,
+        41.25
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "rollover_share": [
+      {
+       "range": [
+        -0.1,
+        0.1
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "hold_sd": [
+      {
+       "range": [
+        0.0,
+        20.97
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "shift_lead_max": [
+      {
+       "range": [
+        -2.0,
+        24.2
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "shift_tail_min": [
+      {
+       "range": [
+        -2.0,
+        8.0
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ]
+    },
+    "Muse": {
+     "band_share": [
+      {
+       "range": [
+        -0.1,
+        1.1
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "pause_median": [
+      {
+       "range": [
+        -55.55,
+        90.2
+       ],
+       "sessions": [
+        "S0",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      },
+      {
+       "range": [
+        249.3,
+        325.6
+       ],
+       "sessions": [
+        "S1"
+       ]
+      }
+     ],
+     "pause_spread": [
+      {
+       "range": [
+        0.0,
+        80.3
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "rollover_share": [
+      {
+       "range": [
+        -0.1,
+        0.933
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "hold_sd": [
+      {
+       "range": [
+        1.962,
+        36.392
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "shift_lead_max": [
+      {
+       "range": [
+        13.0,
+        88.0
+       ],
+       "sessions": [
+        "S0",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ],
+     "shift_tail_min": [
+      {
+       "range": [
+        6.0,
+        52.8
+       ],
+       "sessions": [
+        "S0",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+       ]
+      }
+     ]
+    },
+    "PerplexityComputer": {
+     "band_share": [
+      {
+       "range": [
+        0.233,
+        1.1
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S10"
+       ]
+      }
+     ],
+     "pause_median": [
+      {
+       "range": [
+        15.0,
+        45.65
+       ],
+       "sessions": [
+        "S5",
+        "S6"
+       ]
+      },
+      {
+       "range": [
+        64.8,
+        139.15
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S7",
+        "S8",
+        "S10"
+       ]
+      }
+     ],
+     "pause_spread": [
+      {
+       "range": [
+        0.0,
+        20.5
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S10"
+       ]
+      }
+     ],
+     "rollover_share": [
+      {
+       "range": [
+        -0.1,
+        0.1
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S10"
+       ]
+      }
+     ],
+     "hold_sd": [
+      {
+       "range": [
+        0.39,
+        126.343
+       ],
+       "sessions": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S10"
+       ]
+      }
+     ],
+     "shift_lead_max": [],
+     "shift_tail_min": []
+    }
+   },
+   "typical_values": {
+    "GrokBot": {
+     "hold_ms_p10_p50_p90": [
+      1,
+      1,
+      3
+     ],
+     "pause_ms_p10_p50_p90": [
+      2,
+      3,
+      5
+     ]
+    },
+    "Dot": {
+     "hold_ms_p10_p50_p90": [
+      2,
+      3,
+      5
+     ],
+     "pause_ms_p10_p50_p90": [
+      53,
+      54,
+      57
+     ]
+    },
+    "PerplexityComputer": {
+     "hold_ms_p10_p50_p90": [
+      19,
+      23,
+      28
+     ],
+     "pause_ms_p10_p50_p90": [
+      23,
+      76,
+      84
+     ]
+    },
+    "Muse": {
+     "hold_ms_p10_p50_p90": [
+      54,
+      71,
+      100
+     ],
+     "pause_ms_p10_p50_p90": [
+      -43,
+      17,
+      179
+     ]
+    }
+   }
+  },
+  "human_band": [
+   41.5,
+   null
+  ],
+  "human_profile_by_keys_so_far": {
+   "1 key": {
+    "band_share": [
+     {
+      "range": [
+       -0.1,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [],
+    "pause_spread": [],
+    "rollover_share": [],
+    "hold_sd": [],
+    "shift_lead_max": [
+     {
+      "range": [
+       28.8,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       852.5
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "2 keys": {
+    "band_share": [
+     {
+      "range": [
+       0.4,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -108.9,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [],
+    "rollover_share": [],
+    "hold_sd": [],
+    "shift_lead_max": [
+     {
+      "range": [
+       28.8,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       858.0
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "3 keys": {
+    "band_share": [
+     {
+      "range": [
+       0.567,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -88.0,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [],
+    "rollover_share": [],
+    "hold_sd": [],
+    "shift_lead_max": [
+     {
+      "range": [
+       29.7,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       852.5
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "4-5 keys": {
+    "band_share": [
+     {
+      "range": [
+       0.65,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -74.8,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [
+     {
+      "range": [
+       0.0,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "rollover_share": [
+     {
+      "range": [
+       -0.1,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "hold_sd": [
+     {
+      "range": [
+       2.571,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_lead_max": [
+     {
+      "range": [
+       32.4,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       570.9
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "6-7 keys": {
+    "band_share": [
+     {
+      "range": [
+       0.733,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -61.6,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [
+     {
+      "range": [
+       0.9,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "rollover_share": [
+     {
+      "range": [
+       -0.1,
+       0.933
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "hold_sd": [
+     {
+      "range": [
+       4.78,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_lead_max": [
+     {
+      "range": [
+       42.3,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       309.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "8-10 keys": {
+    "band_share": [
+     {
+      "range": [
+       0.678,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -53.9,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [
+     {
+      "range": [
+       5.4,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "rollover_share": [
+     {
+      "range": [
+       -0.1,
+       0.878
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "hold_sd": [
+     {
+      "range": [
+       6.199,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_lead_max": [
+     {
+      "range": [
+       42.3,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       239.8
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "11+ keys": {
+    "band_share": [
+     {
+      "range": [
+       0.627,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -48.4,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [
+     {
+      "range": [
+       13.95,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "rollover_share": [
+     {
+      "range": [
+       -0.1,
+       0.9
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "hold_sd": [
+     {
+      "range": [
+       6.812,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_lead_max": [
+     {
+      "range": [
+       50.4,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       96.8
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   }
+  },
+  "human_profile_text": {
+   "1 key": "keys in its band 0.00-1.00; pause median never seen; pause spread never seen; rollover never seen; hold SD never seen; Shift lead at least 28.8 ms; Shift tail at most 852.5 ms",
+   "2 keys": "keys in its band 0.40-1.00; pause median at least -108.9 ms; pause spread never seen; rollover never seen; hold SD never seen; Shift lead at least 28.8 ms; Shift tail at most 858 ms",
+   "3 keys": "keys in its band 0.57-1.00; pause median at least -88 ms; pause spread never seen; rollover never seen; hold SD never seen; Shift lead at least 29.7 ms; Shift tail at most 852.5 ms",
+   "4-5 keys": "keys in its band 0.65-1.00; pause median at least -74.8 ms; pause spread at least 0 ms; rollover 0.00-1.00; hold SD at least 2.6 ms; Shift lead at least 32.4 ms; Shift tail at most 570.9 ms",
+   "6-7 keys": "keys in its band 0.73-1.00; pause median at least -61.6 ms; pause spread at least 0.9 ms; rollover 0.00-0.93; hold SD at least 4.8 ms; Shift lead at least 42.3 ms; Shift tail at most 309.1 ms",
+   "8-10 keys": "keys in its band 0.68-1.00; pause median at least -53.9 ms; pause spread at least 5.4 ms; rollover 0.00-0.88; hold SD at least 6.2 ms; Shift lead at least 42.3 ms; Shift tail at most 239.8 ms",
+   "11+ keys": "keys in its band 0.63-1.00; pause median at least -48.4 ms; pause spread at least 13.9 ms; rollover 0.00-0.90; hold SD at least 6.8 ms; Shift lead at least 50.4 ms; Shift tail at most 96.8 ms"
+  },
+  "features": [
+   "fast_iki_mh"
+  ]
+ },
+ "temporal": {
+  "title": "learned on the 11 Dec sessions and CHI'18 folds 1-5",
+  "trained_on_groups": {
+   "Dot": [
+    "S0"
+   ],
+   "GrokBot": [
+    "S0"
+   ],
+   "Muse": [
+    "S0"
+   ],
+   "PerplexityComputer": [
+    "S0"
+   ],
+   "Human": [
+    "S0",
+    "CF1",
+    "CF2",
+    "CF3",
+    "CF4",
+    "CF5"
+   ]
+  },
+  "trained_on_fields": 11576,
+  "classes": [
+   "Dot",
+   "GrokBot",
+   "Muse",
+   "PerplexityComputer",
+   "Human"
+  ],
+  "rules": [
+   "1. For each character key, look up its points in the hold, pause and Shift tables (the pause is the one after the key, so it is added with the next key) and, from the second key on, the fast_iki_mh table for the press-to-press interval from the previous character key (only Human has points there: its log-likelihood ratio against Muse); add them up per class.",
+   "2. At the end of the field, add the points of the 'end' table.",
+   "3. Confidence: divide the points by the temperature for the number of keys so far, add the log prior, and take exp(points) / the sum over the five classes. Once one of GrokBot's tells is seen (a Shift down at most 2 ms before a letter and up 0-3 ms after it, or a last key that is a non-character key held at most 2 ms), GrokBot gets 99.24% and the rest is shared in proportion. The tables below are the raw points (log-probabilities), centred per bin.",
+   "4. The answer is the class with the highest confidence. It is 'none of these' when the keys so far lie outside every profile range of that class (agent profiles as in AgentFingerprint.md; one pooled human profile), or when GrokBot is named without one of its tells by the end of the field."
+  ],
+  "temperature_by_keys_so_far": {
+   "1 key": 1.0057,
+   "2 keys": 1.33,
+   "3 keys": 1.7589,
+   "4-5 keys": 2.3262,
+   "6-7 keys": 3.5379,
+   "8-10 keys": 6.1877,
+   "11+ keys": 12.4457
+  },
+  "grokbot_tell_confidence": 0.9924242424242424,
+  "smoothing_epsilon": 0.001,
+  "prior": {
+   "default": {
+    "Dot": 0.2,
+    "GrokBot": 0.2,
+    "Muse": 0.2,
+    "PerplexityComputer": 0.2,
+    "Human": 0.2
+   },
+   "site_prior_example": {
+    "Dot": 0.0025000000000000022,
+    "GrokBot": 0.0025000000000000022,
+    "Muse": 0.0025000000000000022,
+    "PerplexityComputer": 0.0025000000000000022,
+    "Human": 0.99
+   }
+  },
+  "bins": {
+   "hold_ms_edges": [
+    1,
+    2,
+    3,
+    6,
+    16,
+    31,
+    42,
+    61,
+    91,
+    146
+   ],
+   "pause_ms_edges": [
+    -40,
+    0,
+    5,
+    17,
+    31,
+    47,
+    66,
+    101,
+    151,
+    301
+   ],
+   "shift_lead_ms_edges": [
+    3,
+    71
+   ],
+   "shift_tail_ms_edges": [
+    0,
+    4
+   ],
+   "labels": {
+    "hold": [
+     "0",
+     "1",
+     "2",
+     "3-5",
+     "6-15",
+     "16-30",
+     "31-41",
+     "42-60",
+     "61-90",
+     "91-145",
+     "146+"
+    ],
+    "pause": [
+     "below -40",
+     "-40 to -1",
+     "0-4",
+     "5-16",
+     "17-30",
+     "31-46",
+     "47-65",
+     "66-100",
+     "101-150",
+     "151-300",
+     "301+"
+    ],
+    "shift": [
+     "no Shift",
+     "Shift lead 0-2, tail below 0",
+     "Shift lead 0-2, tail 0-3",
+     "Shift lead 0-2, tail 4+",
+     "Shift lead 3-70, tail below 0",
+     "Shift lead 3-70, tail 0-3",
+     "Shift lead 3-70, tail 4+",
+     "Shift lead 71+, tail below 0",
+     "Shift lead 71+, tail 0-3",
+     "Shift lead 71+, tail 4+"
+    ],
+    "end": [
+     "last key non-character, held 0-2 ms",
+     "any other ending"
+    ],
+    "fast_iki_mh": [
+     "IKI not 21-35 ms",
+     "IKI 21-35 ms"
+    ]
+   },
+   "edge_rule": "a value v is in the first bin whose edge is greater than v (edges are exclusive upper limits)"
+  },
+  "factors": {
+   "hold": "hold time of each character key, ms",
+   "pause": "pause from a character key's release to the next one's press, ms",
+   "shift": "a Shift that went down directly before the character key (lead: Shift down to letter down; tail: letter up to Shift up)",
+   "end": "how the field ends (scored once, at the end of the field)",
+   "fast_iki_mh": "whether two consecutive character keys were pressed 21-35 ms apart; Human's points against Muse only, every other class 0"
+  },
+  "points": {
+   "hold": {
+    "0": {
+     "Dot": -0.848,
+     "GrokBot": 3.374,
+     "Muse": -0.848,
+     "Perplexity": -0.848,
+     "Human": -0.829
+    },
+    "1": {
+     "Dot": -0.17,
+     "GrokBot": 5.023,
+     "Muse": -1.632,
+     "Perplexity": -1.632,
+     "Human": -1.59
+    },
+    "2": {
+     "Dot": 3.002,
+     "GrokBot": 2.677,
+     "Muse": -1.893,
+     "Perplexity": -1.893,
+     "Human": -1.893
+    },
+    "3-5": {
+     "Dot": 4.695,
+     "GrokBot": 1.175,
+     "Muse": -1.978,
+     "Perplexity": -1.978,
+     "Human": -1.914
+    },
+    "6-15": {
+     "Dot": 3.115,
+     "GrokBot": 0.217,
+     "Muse": -1.166,
+     "Perplexity": -1.166,
+     "Human": -1.001
+    },
+    "16-30": {
+     "Dot": -0.542,
+     "GrokBot": -1.091,
+     "Muse": -2.005,
+     "Perplexity": 4.792,
+     "Human": -1.154
+    },
+    "31-41": {
+     "Dot": -2.713,
+     "GrokBot": 0.692,
+     "Muse": 1.393,
+     "Perplexity": 1.476,
+     "Human": -0.848
+    },
+    "42-60": {
+     "Dot": -3.031,
+     "GrokBot": -1.331,
+     "Muse": 3.365,
+     "Perplexity": 0.269,
+     "Human": 0.728
+    },
+    "61-90": {
+     "Dot": -2.856,
+     "GrokBot": -2.299,
+     "Muse": 2.945,
+     "Perplexity": -0.721,
+     "Human": 2.93
+    },
+    "91-145": {
+     "Dot": -2.026,
+     "GrokBot": -2.026,
+     "Muse": 0.535,
+     "Perplexity": -0.643,
+     "Human": 4.16
+    },
+    "146+": {
+     "Dot": -1.332,
+     "GrokBot": -1.332,
+     "Muse": -1.332,
+     "Perplexity": 0.369,
+     "Human": 3.626
+    }
+   },
+   "pause": {
+    "below -40": {
+     "Dot": -1.536,
+     "GrokBot": -1.536,
+     "Muse": 1.648,
+     "Perplexity": -1.536,
+     "Human": 2.959
+    },
+    "-40 to -1": {
+     "Dot": -2.111,
+     "GrokBot": -2.111,
+     "Muse": 3.753,
+     "Perplexity": -2.111,
+     "Human": 2.582
+    },
+    "0-4": {
+     "Dot": -2.829,
+     "GrokBot": 4.018,
+     "Muse": 0.792,
+     "Perplexity": -2.829,
+     "Human": 0.849
+    },
+    "5-16": {
+     "Dot": -2.3,
+     "GrokBot": 0.884,
+     "Muse": 2.23,
+     "Perplexity": -2.3,
+     "Human": 1.487
+    },
+    "17-30": {
+     "Dot": -1.964,
+     "GrokBot": 0.065,
+     "Muse": 2.472,
+     "Perplexity": -1.964,
+     "Human": 1.392
+    },
+    "31-46": {
+     "Dot": -2.345,
+     "GrokBot": 0.118,
+     "Muse": 2.822,
+     "Perplexity": -2.345,
+     "Human": 1.751
+    },
+    "47-65": {
+     "Dot": 3.169,
+     "GrokBot": -1.593,
+     "Muse": 1.408,
+     "Perplexity": -3.726,
+     "Human": 0.741
+    },
+    "66-100": {
+     "Dot": -1.45,
+     "GrokBot": -1.68,
+     "Muse": -0.287,
+     "Perplexity": 2.707,
+     "Human": 0.71
+    },
+    "101-150": {
+     "Dot": -2.406,
+     "GrokBot": -1.431,
+     "Muse": 0.057,
+     "Perplexity": 1.258,
+     "Human": 2.522
+    },
+    "151-300": {
+     "Dot": -2.01,
+     "GrokBot": -2.01,
+     "Muse": 0.522,
+     "Perplexity": 0.585,
+     "Human": 2.913
+    },
+    "301+": {
+     "Dot": -1.656,
+     "GrokBot": -1.656,
+     "Muse": -0.409,
+     "Perplexity": 0.373,
+     "Human": 3.348
+    }
+   },
+   "shift": {
+    "no Shift": {
+     "Dot": 0.057,
+     "GrokBot": -0.061,
+     "Muse": -0.061,
+     "Perplexity": 0.057,
+     "Human": 0.008
+    },
+    "Shift lead 0-2, tail below 0": {
+     "Dot": 0.0,
+     "GrokBot": 0.0,
+     "Muse": 0.0,
+     "Perplexity": 0.0,
+     "Human": 0.0
+    },
+    "Shift lead 0-2, tail 0-3": {
+     "Dot": -0.945,
+     "GrokBot": 3.781,
+     "Muse": -0.945,
+     "Perplexity": -0.945,
+     "Human": -0.945
+    },
+    "Shift lead 0-2, tail 4+": {
+     "Dot": 0.0,
+     "GrokBot": 0.0,
+     "Muse": 0.0,
+     "Perplexity": 0.0,
+     "Human": 0.0
+    },
+    "Shift lead 3-70, tail below 0": {
+     "Dot": -0.179,
+     "GrokBot": -0.179,
+     "Muse": -0.179,
+     "Perplexity": -0.179,
+     "Human": 0.716
+    },
+    "Shift lead 3-70, tail 0-3": {
+     "Dot": -0.041,
+     "GrokBot": -0.041,
+     "Muse": -0.041,
+     "Perplexity": -0.041,
+     "Human": 0.164
+    },
+    "Shift lead 3-70, tail 4+": {
+     "Dot": -1.077,
+     "GrokBot": -1.077,
+     "Muse": 3.65,
+     "Perplexity": -1.077,
+     "Human": -0.418
+    },
+    "Shift lead 71+, tail below 0": {
+     "Dot": -0.703,
+     "GrokBot": -0.703,
+     "Muse": -0.703,
+     "Perplexity": -0.703,
+     "Human": 2.814
+    },
+    "Shift lead 71+, tail 0-3": {
+     "Dot": -0.272,
+     "GrokBot": -0.272,
+     "Muse": -0.272,
+     "Perplexity": -0.272,
+     "Human": 1.089
+    },
+    "Shift lead 71+, tail 4+": {
+     "Dot": -0.485,
+     "GrokBot": -0.485,
+     "Muse": -0.485,
+     "Perplexity": -0.485,
+     "Human": 1.941
+    }
+   },
+   "end": {
+    "last key non-character, held 0-2 ms": {
+     "Dot": -1.382,
+     "GrokBot": 5.527,
+     "Muse": -1.382,
+     "Perplexity": -1.382,
+     "Human": -1.382
+    },
+    "any other ending": {
+     "Dot": 1.382,
+     "GrokBot": -5.527,
+     "Muse": 1.382,
+     "Perplexity": 1.382,
+     "Human": 1.382
+    }
+   },
+   "fast_iki_mh": {
+    "IKI not 21-35 ms": {
+     "Dot": -0.024,
+     "GrokBot": -0.024,
+     "Muse": -0.024,
+     "Perplexity": -0.024,
+     "Human": 0.095
+    },
+    "IKI 21-35 ms": {
+     "Dot": 0.623,
+     "GrokBot": 0.623,
+     "Muse": 0.623,
+     "Perplexity": 0.623,
+     "Human": -2.492
+    }
+   }
+  },
+  "log_probabilities": {
+   "Dot": {
+    "hold": [
+     -6.918695,
+     -5.456193,
+     -2.023321,
+     -0.246173,
+     -2.637731,
+     -5.456193,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695
+    ],
+    "pause": [
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -0.023796,
+     -4.225819,
+     -6.918695,
+     -6.918695,
+     -6.918695
+    ],
+    "shift": [
+     -0.008951,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706
+    ],
+    "end": [
+     -6.909753,
+     -0.000999
+    ],
+    "fast_iki_mh": [
+     0.0,
+     0.0
+    ]
+   },
+   "GrokBot": {
+    "hold": [
+     -2.696776,
+     -0.263101,
+     -2.34892,
+     -3.76647,
+     -5.536139,
+     -6.005394,
+     -3.514021,
+     -5.218026,
+     -6.361214,
+     -6.918695,
+     -6.918695
+    ],
+    "pause": [
+     -6.918695,
+     -6.918695,
+     -0.072103,
+     -3.734804,
+     -4.889026,
+     -4.45537,
+     -4.785948,
+     -4.45537,
+     -5.943045,
+     -6.918695,
+     -6.918695
+    ],
+    "shift": [
+     -0.127541,
+     -6.917706,
+     -2.190846,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706
+    ],
+    "end": [
+     -0.000999,
+     -6.909753
+    ],
+    "fast_iki_mh": [
+     0.0,
+     0.0
+    ]
+   },
+   "Muse": {
+    "hold": [
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -2.812727,
+     -0.522587,
+     -1.117028,
+     -4.358349,
+     -6.918695
+    ],
+    "pause": [
+     -3.734804,
+     -1.054383,
+     -3.297997,
+     -2.388943,
+     -2.482286,
+     -1.751739,
+     -1.785282,
+     -3.062587,
+     -4.45537,
+     -4.387362,
+     -5.671853
+    ],
+    "shift": [
+     -0.127541,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -2.190846,
+     -6.917706,
+     -6.917706,
+     -6.917706
+    ],
+    "end": [
+     -6.909753,
+     -0.000999
+    ],
+    "fast_iki_mh": [
+     0.0,
+     0.0
+    ]
+   },
+   "PerplexityComputer": {
+    "hold": [
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -0.121838,
+     -2.730172,
+     -3.618446,
+     -4.783029,
+     -5.536139,
+     -5.218026
+    ],
+    "pause": [
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -6.918695,
+     -0.068595,
+     -3.25471,
+     -4.323687,
+     -4.889026
+    ],
+    "shift": [
+     -0.008951,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.917706
+    ],
+    "end": [
+     -6.909753,
+     -0.000999
+    ],
+    "fast_iki_mh": [
+     0.0,
+     0.0
+    ]
+   },
+   "Human": {
+    "hold": [
+     -6.899013,
+     -6.876315,
+     -6.918695,
+     -6.85512,
+     -6.754336,
+     -6.06832,
+     -5.053407,
+     -3.159742,
+     -1.132558,
+     -0.732693,
+     -1.960484
+    ],
+    "pause": [
+     -2.423643,
+     -2.225672,
+     -3.241043,
+     -3.131695,
+     -3.562693,
+     -2.822721,
+     -2.451759,
+     -2.066028,
+     -1.990286,
+     -1.996122,
+     -1.91402
+    ],
+    "shift": [
+     -0.058632,
+     -6.917706,
+     -6.917706,
+     -6.917706,
+     -6.022404,
+     -6.713162,
+     -6.258387,
+     -3.400624,
+     -5.556269,
+     -4.491221
+    ],
+    "end": [
+     -6.909753,
+     -0.000999
+    ],
+    "fast_iki_mh": [
+     0.118651,
+     -3.115618
+    ]
+   }
+  },
+  "four_agent_card": {
+   "title": "the four-agent card (profiles, bands, GrokBot's tells)",
+   "trained_on_sessions": {
+    "Dot": [
+     "S0"
+    ],
+    "GrokBot": [
+     "S0"
+    ],
+    "Muse": [
+     "S0"
+    ],
+    "PerplexityComputer": [
+     "S0"
+    ]
+   },
+   "trained_on_fields": 507,
+   "rules": [
+    "1. GrokBot if a Shift goes down at most 2 ms before a letter and comes up 0-3 ms after it,",
+    "   or if the field's last key is a non-character key held at most 2 ms.",
+    "2. Hold time of each character key: GrokBot 0-1 ms | Dot 2-16 ms | PerplexityComputer 17-36 ms | Muse 37 ms or more",
+    "3. GrokBot- or Dot-band keys: a pause of 26 ms or less before the next key means GrokBot, a longer one Dot.",
+    "4. The answer is the majority of the keys so far (a tie goes to the answer seen first).",
+    "5. 'None of these' unless each statistic of the keys so far lies in a range the agent showed in training",
+    "   (ranges from sessions that do not overlap are listed separately):",
+    "   GrokBot: any share of keys in its band; pause median 0 to 70.4 ms; pause spread 0 to 25.3 ms; rollover 0.00-0.10; hold SD 0 to 5.7 ms; Shift lead -2 to 4 ms; Shift tail -2 to 5 ms",
+    "   Dot: at least 57% of keys in its band; pause median 48.6 to 68.2 ms; pause spread 0 to 5 ms; rollover 0.00-0.10; hold SD 0 to 7.7 ms; never a Shift before a letter",
+    "   PerplexityComputer: any share of keys in its band; pause median 65.7 to 139.2 ms; pause spread 0 to 17 ms; rollover 0.00-0.10; hold SD 0.7 to 126.3 ms; never a Shift before a letter",
+    "   Muse: at least 73% of keys in its band; pause median -33 to 75.9 ms; pause spread 0 to 48.4 ms; rollover 0.00-0.85; hold SD 2.6 to 21.6 ms; Shift lead 16 to 52.8 ms; Shift tail 6 to 41.8 ms",
+    "6. GrokBot also needs one of its tells by the end of the field (seen in 100.0% of its training fields)."
+   ],
+   "grokbot_tells": {
+    "shift_wrap": {
+     "lead_max_ms": 2,
+     "tail_ms": [
+      0,
+      3
+     ]
+    },
+    "last_key_non_character_hold_max_ms": 2
+   },
+   "hold_order": [
+    "GrokBot",
+    "Dot",
+    "PerplexityComputer",
+    "Muse"
+   ],
+   "hold_cuts_ms": [
+    1.5,
+    16.5,
+    36.5
+   ],
+   "hold_bands": {
+    "GrokBot": "0-1 ms",
+    "Dot": "2-16 ms",
+    "PerplexityComputer": "17-36 ms",
+    "Muse": "37 ms or more"
+   },
+   "pause_cut_ms": 26.5,
+   "pause_decides_between": [
+    "GrokBot",
+    "Dot"
+   ],
+   "vote": "majority of the per-key answers so far; a tie goes to the answer seen first",
+   "profile_rule": "answer 'none of these' when a statistic of the keys so far lies outside every range listed for the agent, or is one the agent never showed; each range is the central 99% of one training session's values over every prefix of every field, widened by 10% or 2 ms, whichever is more (shares by 0.1; the lower limit of a variation by 10% only); ranges that overlap are merged",
+   "tell_required_by_end_of_field": [
+    "GrokBot"
+   ],
+   "tell_share_in_training": {
+    "Dot": 0.0,
+    "GrokBot": 1.0,
+    "Muse": 0.0,
+    "PerplexityComputer": 0.0
+   },
+   "profile_statistics": {
+    "band_share": "share of keys whose hold is in the agent's band",
+    "pause_median": "median pause from a key's release to the next key's press",
+    "pause_spread": "median distance of those pauses from their median",
+    "rollover_share": "share of keys pressed before the previous key came up",
+    "hold_sd": "standard deviation of the hold times",
+    "shift_lead_max": "longest time from Shift down to the letter down",
+    "shift_tail_min": "shortest time from the letter up to Shift up (negative: Shift came up first)"
+   },
+   "profiles": {
+    "Dot": {
+     "band_share": [
+      {
+       "range": [
+        0.567,
+        1.1
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "pause_median": [
+      {
+       "range": [
+        48.6,
+        68.2
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "pause_spread": [
+      {
+       "range": [
+        0.0,
+        5.0
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "rollover_share": [
+      {
+       "range": [
+        -0.1,
+        0.1
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "hold_sd": [
+      {
+       "range": [
+        0.0,
+        7.706
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "shift_lead_max": [],
+     "shift_tail_min": []
+    },
+    "GrokBot": {
+     "band_share": [
+      {
+       "range": [
+        -0.1,
+        1.1
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "pause_median": [
+      {
+       "range": [
+        0.0,
+        70.4
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "pause_spread": [
+      {
+       "range": [
+        0.0,
+        25.3
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "rollover_share": [
+      {
+       "range": [
+        -0.1,
+        0.1
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "hold_sd": [
+      {
+       "range": [
+        0.0,
+        5.722
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "shift_lead_max": [
+      {
+       "range": [
+        -2.0,
+        4.0
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "shift_tail_min": [
+      {
+       "range": [
+        -2.0,
+        5.0
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ]
+    },
+    "Muse": {
+     "band_share": [
+      {
+       "range": [
+        0.733,
+        1.1
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "pause_median": [
+      {
+       "range": [
+        -33.0,
+        75.9
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "pause_spread": [
+      {
+       "range": [
+        0.0,
+        48.4
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "rollover_share": [
+      {
+       "range": [
+        -0.1,
+        0.85
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "hold_sd": [
+      {
+       "range": [
+        2.645,
+        21.577
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "shift_lead_max": [
+      {
+       "range": [
+        16.0,
+        52.8
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "shift_tail_min": [
+      {
+       "range": [
+        6.0,
+        41.8
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ]
+    },
+    "PerplexityComputer": {
+     "band_share": [
+      {
+       "range": [
+        -0.1,
+        1.1
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "pause_median": [
+      {
+       "range": [
+        65.7,
+        139.15
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "pause_spread": [
+      {
+       "range": [
+        0.0,
+        17.0
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "rollover_share": [
+      {
+       "range": [
+        -0.1,
+        0.1
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "hold_sd": [
+      {
+       "range": [
+        0.673,
+        126.343
+       ],
+       "sessions": [
+        "S0"
+       ]
+      }
+     ],
+     "shift_lead_max": [],
+     "shift_tail_min": []
+    }
+   },
+   "typical_values": {
+    "GrokBot": {
+     "hold_ms_p10_p50_p90": [
+      1,
+      1,
+      2
+     ],
+     "pause_ms_p10_p50_p90": [
+      2,
+      3,
+      4
+     ]
+    },
+    "Dot": {
+     "hold_ms_p10_p50_p90": [
+      2,
+      3,
+      5
+     ],
+     "pause_ms_p10_p50_p90": [
+      54,
+      56,
+      59
+     ]
+    },
+    "PerplexityComputer": {
+     "hold_ms_p10_p50_p90": [
+      21,
+      24,
+      31
+     ],
+     "pause_ms_p10_p50_p90": [
+      75,
+      78,
+      91
+     ]
+    },
+    "Muse": {
+     "hold_ms_p10_p50_p90": [
+      44,
+      56,
+      73
+     ],
+     "pause_ms_p10_p50_p90": [
+      -26,
+      16,
+      60
+     ]
+    }
+   }
+  },
+  "human_band": [
+   36.5,
+   null
+  ],
+  "human_profile_by_keys_so_far": {
+   "1 key": {
+    "band_share": [
+     {
+      "range": [
+       0.9,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [],
+    "pause_spread": [],
+    "rollover_share": [],
+    "hold_sd": [],
+    "shift_lead_max": [
+     {
+      "range": [
+       29.7,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       807.4
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "2 keys": {
+    "band_share": [
+     {
+      "range": [
+       0.4,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -114.4,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [],
+    "rollover_share": [],
+    "hold_sd": [],
+    "shift_lead_max": [
+     {
+      "range": [
+       29.7,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       882.2
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "3 keys": {
+    "band_share": [
+     {
+      "range": [
+       0.567,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -94.6,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [],
+    "rollover_share": [],
+    "hold_sd": [],
+    "shift_lead_max": [
+     {
+      "range": [
+       34.2,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       796.4
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "4-5 keys": {
+    "band_share": [
+     {
+      "range": [
+       0.65,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -79.2,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [
+     {
+      "range": [
+       0.0,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "rollover_share": [
+     {
+      "range": [
+       -0.1,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "hold_sd": [
+     {
+      "range": [
+       2.694,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_lead_max": [
+     {
+      "range": [
+       34.2,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       309.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "6-7 keys": {
+    "band_share": [
+     {
+      "range": [
+       0.733,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -69.3,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [
+     {
+      "range": [
+       0.9,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "rollover_share": [
+     {
+      "range": [
+       -0.1,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "hold_sd": [
+     {
+      "range": [
+       4.948,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_lead_max": [
+     {
+      "range": [
+       42.3,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       309.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "8-10 keys": {
+    "band_share": [
+     {
+      "range": [
+       0.775,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -56.1,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [
+     {
+      "range": [
+       3.6,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "rollover_share": [
+     {
+      "range": [
+       -0.1,
+       0.957
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "hold_sd": [
+     {
+      "range": [
+       6.17,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_lead_max": [
+     {
+      "range": [
+       43.2,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       206.8
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   },
+   "11+ keys": {
+    "band_share": [
+     {
+      "range": [
+       0.809,
+       1.1
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_median": [
+     {
+      "range": [
+       -51.7,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "pause_spread": [
+     {
+      "range": [
+       14.4,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "rollover_share": [
+     {
+      "range": [
+       -0.1,
+       0.9
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "hold_sd": [
+     {
+      "range": [
+       6.583,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_lead_max": [
+     {
+      "range": [
+       50.4,
+       null
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ],
+    "shift_tail_min": [
+     {
+      "range": [
+       null,
+       61.6
+      ],
+      "sessions": [
+       "all"
+      ]
+     }
+    ]
+   }
+  },
+  "human_profile_text": {
+   "1 key": "keys in its band 0.90-1.00; pause median never seen; pause spread never seen; rollover never seen; hold SD never seen; Shift lead at least 29.7 ms; Shift tail at most 807.4 ms",
+   "2 keys": "keys in its band 0.40-1.00; pause median at least -114.4 ms; pause spread never seen; rollover never seen; hold SD never seen; Shift lead at least 29.7 ms; Shift tail at most 882.2 ms",
+   "3 keys": "keys in its band 0.57-1.00; pause median at least -94.6 ms; pause spread never seen; rollover never seen; hold SD never seen; Shift lead at least 34.2 ms; Shift tail at most 796.4 ms",
+   "4-5 keys": "keys in its band 0.65-1.00; pause median at least -79.2 ms; pause spread at least 0 ms; rollover 0.00-1.00; hold SD at least 2.7 ms; Shift lead at least 34.2 ms; Shift tail at most 309.1 ms",
+   "6-7 keys": "keys in its band 0.73-1.00; pause median at least -69.3 ms; pause spread at least 0.9 ms; rollover 0.00-1.00; hold SD at least 4.9 ms; Shift lead at least 42.3 ms; Shift tail at most 309.1 ms",
+   "8-10 keys": "keys in its band 0.78-1.00; pause median at least -56.1 ms; pause spread at least 3.6 ms; rollover 0.00-0.96; hold SD at least 6.2 ms; Shift lead at least 43.2 ms; Shift tail at most 206.8 ms",
+   "11+ keys": "keys in its band 0.81-1.00; pause median at least -51.7 ms; pause spread at least 14.4 ms; rollover 0.00-0.90; hold SD at least 6.6 ms; Shift lead at least 50.4 ms; Shift tail at most 61.6 ms"
+  },
+  "features": [
+   "fast_iki_mh"
+  ]
+ }
+}
