@@ -175,9 +175,8 @@ Leave one session out, whole field, top answer:
 
 ## Sources and license
 
-Human `Run11` to `Run188` are derived from the dataset of Dhakal, Feit, Kristensson and Oulasvirta, "Observations on Typing from 136 Million Keystrokes", CHI 2018 ([dataset and terms](https://userinterfaces.aalto.fi/136Mkeystrokes/)). Those runs remain under that dataset's terms. Please cite the paper if you use them.
+> **Human data license.** The human data in `Results/Datasets/Human` is built on the dataset from Dhakal, Feit, Kristensson and Oulasvirta, "Observations on Typing from 136 Million Keystrokes", CHI 2018, and is distributed under that dataset's terms, not the licenses below. Read the [dataset page and its terms](https://userinterfaces.aalto.fi/136Mkeystrokes/) before using it, and cite the paper if you do.
 
 The KF1 format borrows its shape from Akamai's passive HTTP/2 fingerprint (Shuster, Black Hat EU 2017).
 
-<!-- TODO: confirm license -->
-Code in `KF1-Lib` is MIT licensed. The rest of `Results` (the agent runs, my own typing and the analysis output) is CC BY 4.0.
+Code in `KF1-Lib` is MIT licensed. The agent runs and the analysis output in `Results` are CC BY 4.0.
